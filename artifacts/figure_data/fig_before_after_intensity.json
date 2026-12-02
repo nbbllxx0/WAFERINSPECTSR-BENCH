@@ -1,0 +1,30 @@
+{
+ "case": "main_before_after",
+ "profile_row_in_crop": 33,
+ "truth_columns_on_row": [
+  29,
+  37
+ ],
+ "values": {
+  "true_hr": {
+   "mean_in_truth": 0.9365469217300415,
+   "row_max_in_truth": 0.9580032229423523
+  },
+  "defect_free_hr": {
+   "mean_in_truth": 0.3550530970096588,
+   "row_max_in_truth": 0.7053213119506836
+  },
+  "bicubic": {
+   "mean_in_truth": 0.7403760552406311,
+   "row_max_in_truth": 0.95686274766922
+  },
+  "sr_lite_original": {
+   "mean_in_truth": 0.7557247877120972,
+   "row_max_in_truth": 0.8082525134086609
+  },
+  "sr_lite_longer": {
+   "mean_in_truth": 0.6895836591720581,
+   "row_max_in_truth": 0.7386043071746826
+  }
+ }
+}

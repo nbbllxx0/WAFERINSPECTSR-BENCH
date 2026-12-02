@@ -7,6 +7,8 @@ dependencies:
   - numpy
   - pillow
   - pyyaml
+  - scipy
+  - pandas
   - pytest
   - pip:
       - onnxruntime

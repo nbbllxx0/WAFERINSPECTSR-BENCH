@@ -1,0 +1,367 @@
+{
+ "unet_lr": {
+  "label": "Compact U-Net direct detector (LR input)",
+  "n_repetitions": 10,
+  "selection_fallback": 2,
+  "selection_feasible": 8,
+  "test_feasible": 1,
+  "feasibility_rule": "held-out feasible: nominal-test image-macro FPR <= 4.5e-4 (JM-BASE Section 3)",
+  "temperature": {
+   "mean": 0.5,
+   "sd_pop": 0.0
+  },
+  "calibration_target": {
+   "mean": 0.00023600000000000002,
+   "sd_pop": 0.00010716342659695049
+  },
+  "threshold": {
+   "mean": 0.8597957700490951,
+   "sd_pop": 0.20381857607666223
+  },
+  "policy_clean_calibration_fpr": {
+   "mean": 0.00036468505859375,
+   "sd_pop": 0.000491294874168625
+  },
+  "test_recall": {
+   "mean": 0.15087916493320203,
+   "sd_pop": 0.06513747341463762
+  },
+  "test_fpr": {
+   "mean": 0.006211375317519717,
+   "sd_pop": 0.004194931605287213
+  },
+  "test_precision": {
+   "mean": 0.1663867205041588,
+   "sd_pop": 0.06813756812618849
+  },
+  "test_component_recall": {
+   "mean": 0.30624999999999997,
+   "sd_pop": 0.1098649739452934
+  },
+  "test_component_iou10_recall": {
+   "mean": 0.26458333333333334,
+   "sd_pop": 0.1074685031377411
+  },
+  "test_edge_f1": {
+   "mean": 0.08850272203282403,
+   "sd_pop": 0.03914699512036682
+  },
+  "weak_recall": {
+   "mean": 0.003348223448780789,
+   "sd_pop": 0.004199477957682902
+  },
+  "residue_recall": {
+   "mean": 0.00024848346500319125,
+   "sd_pop": 0.00046235529919649214
+  },
+  "clean_hallucination": {
+   "mean": 0.0009737014770507812,
+   "sd_pop": 0.001090446604620688
+  },
+  "clean_test_fpr": {
+   "mean": 0.0009737014770507812,
+   "sd_pop": 0.001090446604620688
+  },
+  "weak_fpr": {
+   "mean": 0.002648259914785952,
+   "sd_pop": 0.0018364837628382052
+  },
+  "residue_fpr": {
+   "mean": 0.015400973511788488,
+   "sd_pop": 0.00842392340639631
+  },
+  "test_false_pixels": {
+   "mean": 19359.1,
+   "sd_pop": 13081.884806479533
+  },
+  "test_clean_pixels": {
+   "mean": 3117195.2,
+   "sd_pop": 794.7161505845971
+  },
+  "clean_calib_false_pixels": {
+   "mean": 382.4,
+   "sd_pop": 515.1600139762402
+  },
+  "clean_calib_clean_pixels": {
+   "mean": 1048576.0,
+   "sd_pop": 0.0
+  },
+  "test_hits_min4": {
+   "mean": 12.7,
+   "sd_pop": 5.158488150611573
+  },
+  "test_touches": {
+   "mean": 14.7,
+   "sd_pop": 5.273518749374084
+  },
+  "test_eligible_truths": {
+   "mean": 48.0,
+   "sd_pop": 0.0
+  },
+  "weak_hits_min4": {
+   "mean": 0.0,
+   "sd_pop": 0.0
+  },
+  "weak_touches": {
+   "mean": 1.6,
+   "sd_pop": 1.6852299546352716
+  },
+  "residue_hits_min4": {
+   "mean": 0.0,
+   "sd_pop": 0.0
+  },
+  "residue_touches": {
+   "mean": 0.4,
+   "sd_pop": 0.66332495807108
+  },
+  "test_false_alarms_min4": {
+   "mean": 395.4,
+   "sd_pop": 237.22697991586034
+  },
+  "clean_test_false_alarms_min4": {
+   "mean": 41.8,
+   "sd_pop": 36.872211758992705
+  },
+  "clean_test_fields": {
+   "mean": 24.0,
+   "sd_pop": 0.0
+  },
+  "test_fields": {
+   "mean": 48.0,
+   "sd_pop": 0.0
+  }
+ },
+ "aspp_lr": {
+  "label": "Compact ASPP direct detector (LR input)",
+  "n_repetitions": 10,
+  "selection_fallback": 3,
+  "selection_feasible": 7,
+  "test_feasible": 0,
+  "feasibility_rule": "held-out feasible: nominal-test image-macro FPR <= 4.5e-4 (JM-BASE Section 3)",
+  "temperature": {
+   "mean": 0.55,
+   "sd_pop": 0.09999999999999999
+  },
+  "calibration_target": {
+   "mean": 0.000167,
+   "sd_pop": 0.00012133012816279391
+  },
+  "threshold": {
+   "mean": 0.9995698153972625,
+   "sd_pop": 0.0009844692275230403
+  },
+  "policy_clean_calibration_fpr": {
+   "mean": 0.0006094932556152344,
+   "sd_pop": 0.0007897614709386253
+  },
+  "test_recall": {
+   "mean": 0.24793834627230066,
+   "sd_pop": 0.03339709319394933
+  },
+  "test_fpr": {
+   "mean": 0.011598966749794668,
+   "sd_pop": 0.006448817189518158
+  },
+  "test_precision": {
+   "mean": 0.183095694749159,
+   "sd_pop": 0.04128706832485359
+  },
+  "test_component_recall": {
+   "mean": 0.3770833333333333,
+   "sd_pop": 0.0648515934011391
+  },
+  "test_component_iou10_recall": {
+   "mean": 0.36041666666666666,
+   "sd_pop": 0.06183675866523262
+  },
+  "test_edge_f1": {
+   "mean": 0.11673549602718317,
+   "sd_pop": 0.03169226308632692
+  },
+  "weak_recall": {
+   "mean": 0.012356128769592984,
+   "sd_pop": 0.007463468283803472
+  },
+  "residue_recall": {
+   "mean": 0.000700233664859165,
+   "sd_pop": 0.0007643761500108056
+  },
+  "clean_hallucination": {
+   "mean": 0.0017575581868489582,
+   "sd_pop": 0.0016839069578413908
+  },
+  "clean_test_fpr": {
+   "mean": 0.0017575581868489582,
+   "sd_pop": 0.0016839069578413908
+  },
+  "weak_fpr": {
+   "mean": 0.005055924269945495,
+   "sd_pop": 0.0027427741055223954
+  },
+  "residue_fpr": {
+   "mean": 0.03909900870249337,
+   "sd_pop": 0.022790732763869462
+  },
+  "test_false_pixels": {
+   "mean": 36143.0,
+   "sd_pop": 20041.365736895277
+  },
+  "test_clean_pixels": {
+   "mean": 3117195.2,
+   "sd_pop": 794.7161505845971
+  },
+  "clean_calib_false_pixels": {
+   "mean": 639.1,
+   "sd_pop": 828.1249241509399
+  },
+  "clean_calib_clean_pixels": {
+   "mean": 1048576.0,
+   "sd_pop": 0.0
+  },
+  "test_hits_min4": {
+   "mean": 17.3,
+   "sd_pop": 2.968164415931166
+  },
+  "test_touches": {
+   "mean": 18.1,
+   "sd_pop": 3.1128764832546763
+  },
+  "test_eligible_truths": {
+   "mean": 48.0,
+   "sd_pop": 0.0
+  },
+  "weak_hits_min4": {
+   "mean": 0.8,
+   "sd_pop": 0.7483314773547883
+  },
+  "weak_touches": {
+   "mean": 2.5,
+   "sd_pop": 1.2041594578792296
+  },
+  "residue_hits_min4": {
+   "mean": 0.0,
+   "sd_pop": 0.0
+  },
+  "residue_touches": {
+   "mean": 0.8,
+   "sd_pop": 0.8717797887081348
+  },
+  "test_false_alarms_min4": {
+   "mean": 564.3,
+   "sd_pop": 157.16936724438386
+  },
+  "clean_test_false_alarms_min4": {
+   "mean": 71.5,
+   "sd_pop": 46.331954415931996
+  },
+  "clean_test_fields": {
+   "mean": 24.0,
+   "sd_pop": 0.0
+  },
+  "test_fields": {
+   "mean": 48.0,
+   "sd_pop": 0.0
+  }
+ },
+ "padim_hr_grid": {
+  "label": "PaDiM-style anomaly baseline (one repetition), bicubic-enlarged HR-grid features",
+  "n_repetitions": 1,
+  "selection_fallback": 0,
+  "selection_feasible": 1,
+  "test_feasible": 1,
+  "feasibility_rule": "held-out feasible: nominal-test image-macro FPR <= 4.5e-4 (JM-BASE Section 3)",
+  "temperature": {
+   "value": 0.5
+  },
+  "calibration_target": {
+   "value": 0.0003
+  },
+  "threshold": {
+   "value": 0.5517042875289917
+  },
+  "policy_clean_calibration_fpr": {
+   "value": 0.00031948089599609375
+  },
+  "test_recall": {
+   "value": 0.005751671287030284
+  },
+  "test_fpr": {
+   "value": 2.245382153543172e-06
+  },
+  "test_precision": {
+   "value": 0.1997979375696767
+  },
+  "test_component_recall": {
+   "value": 0.20833333333333334
+  },
+  "test_component_iou10_recall": {
+   "value": 0.0
+  },
+  "test_edge_f1": {
+   "value": 0.017268339767558268
+  },
+  "weak_recall": {
+   "value": 0.0
+  },
+  "residue_recall": {
+   "value": 0.00020576131687242798
+  },
+  "clean_hallucination": {
+   "value": 0.000240325927734375
+  },
+  "clean_test_fpr": {
+   "value": 0.000240325927734375
+  },
+  "weak_fpr": {
+   "value": 6.266831288154853e-05
+  },
+  "residue_fpr": {
+   "value": 1.2920223678723152e-06
+  },
+  "test_false_pixels": {
+   "value": 7.0
+  },
+  "test_clean_pixels": {
+   "value": 3117028.0
+  },
+  "clean_calib_false_pixels": {
+   "value": 335.0
+  },
+  "clean_calib_clean_pixels": {
+   "value": 1048576.0
+  },
+  "test_hits_min4": {
+   "value": 0.0
+  },
+  "test_touches": {
+   "value": 10.0
+  },
+  "test_eligible_truths": {
+   "value": 48.0
+  },
+  "weak_hits_min4": {
+   "value": 0.0
+  },
+  "weak_touches": {
+   "value": 0.0
+  },
+  "residue_hits_min4": {
+   "value": 0.0
+  },
+  "residue_touches": {
+   "value": 1.0
+  },
+  "test_false_alarms_min4": {
+   "value": 0.0
+  },
+  "clean_test_false_alarms_min4": {
+   "value": 37.0
+  },
+  "clean_test_fields": {
+   "value": 24.0
+  },
+  "test_fields": {
+   "value": 48.0
+  }
+ }
+}

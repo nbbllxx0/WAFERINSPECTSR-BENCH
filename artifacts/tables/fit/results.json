@@ -1,0 +1,352 @@
+{
+ "P1_srlite": {
+  "definition": "L1(sr_lite_long, selected milestone) - L1(archived srlite.pt), val_calib",
+  "n": 10,
+  "mean": -0.020878297815618386,
+  "sd": 0.0027757511753782604,
+  "t_quantile_0975": 2.262157162798205,
+  "df": 9,
+  "ci95": [
+   -0.022863950588181414,
+   -0.018892645043055357
+  ],
+  "n_negative": 10,
+  "n_positive": 0,
+  "n_zero": 0,
+  "per_repetition": {
+   "7": -0.02169475795460407,
+   "11": -0.020289819506261964,
+   "13": -0.023471674507232976,
+   "17": -0.026068088093565756,
+   "19": -0.018002029765487038,
+   "23": -0.01758857465890351,
+   "29": -0.019758832756068045,
+   "31": -0.0205939936109516,
+   "37": -0.017998273609681092,
+   "41": -0.0233169336934278
+  },
+  "decision": {
+   "outcome": "support",
+   "permitted_statement": "The longer fit lowered validation reconstruction error",
+   "complete_10_repetitions": true,
+   "label": null
+  },
+  "environment_caveat": {
+   "archived_and_current_epoch5_states_differ": true,
+   "within_trajectory_effect_reported_beside_P1": true,
+   "rule": "compare the sign of mean(P1_delta) with the sign of mean(S1_within_trajectory_delta); the environment gap is reported but does not enter the rule",
+   "mean_P1": -0.020878297815618386,
+   "mean_within_trajectory": -0.02087564453836128,
+   "mean_P1_sign": -1,
+   "mean_within_trajectory_sign": -1,
+   "signs_differ": false
+  }
+ },
+ "P2_naf_refit": {
+  "definition": "L1(naf_refit_long, selected milestone) - L1(naf_refit, 20 epochs), val_calib",
+  "n": 10,
+  "mean": -0.005317338061022592,
+  "sd": 0.0012743283722272587,
+  "t_quantile_0975": 2.262157162798205,
+  "df": 9,
+  "ci95": [
+   -0.006228937662569717,
+   -0.0044057384594754665
+  ],
+  "n_negative": 10,
+  "n_positive": 0,
+  "n_zero": 0,
+  "per_repetition": {
+   "7": -0.006365956152152297,
+   "11": -0.004118920322913722,
+   "13": -0.004517595275594033,
+   "17": -0.007025376238170011,
+   "19": -0.0065913694986141635,
+   "23": -0.007013602859544221,
+   "29": -0.004658251865656826,
+   "31": -0.0037640328895864883,
+   "37": -0.004671097430933635,
+   "41": -0.004447178077060521
+  },
+  "decision": {
+   "outcome": "support",
+   "permitted_statement": "The longer fit lowered validation reconstruction error",
+   "complete_10_repetitions": true,
+   "label": null
+  }
+ },
+ "S1_srlite_within_trajectory": {
+  "definition": "L1(selected) - L1(epoch 5 of the same long trajectory)",
+  "n": 10,
+  "mean": -0.02087564453836128,
+  "sd": 0.002776254560600387,
+  "t_quantile_0975": 2.262157162798205,
+  "df": 9,
+  "ci95": [
+   -0.022861657411019323,
+   -0.01888963166570324
+  ],
+  "n_negative": 10,
+  "n_positive": 0,
+  "n_zero": 0,
+  "per_repetition": {
+   "7": -0.02169254057062453,
+   "11": -0.020277663363831522,
+   "13": -0.023473270446613625,
+   "17": -0.026067144719774227,
+   "19": -0.018001656146168443,
+   "23": -0.017586550068980245,
+   "29": -0.019757800099732492,
+   "31": -0.020595106101112037,
+   "37": -0.017993586076201495,
+   "41": -0.023311127790574204
+  }
+ },
+ "S1_srlite_environment_gap": {
+  "definition": "L1(epoch 5 of the long trajectory) - L1(archived srlite.pt)",
+  "n": 10,
+  "mean": -2.6532772571030704e-06,
+  "sd": 4.054501097865516e-06,
+  "t_quantile_0975": 2.262157162798205,
+  "df": 9,
+  "ci95": [
+   -5.553692617726809e-06,
+   2.4713810352066774e-07
+  ],
+  "n_negative": 8,
+  "n_positive": 2,
+  "n_zero": 0,
+  "per_repetition": {
+   "7": -2.2173839795414096e-06,
+   "11": -1.2156142430441719e-05,
+   "13": 1.5959393806497246e-06,
+   "17": -9.433737915287566e-07,
+   "19": -3.736193185943648e-07,
+   "23": -2.0245899232662623e-06,
+   "29": -1.0326563355533835e-06,
+   "31": 1.1124901604375736e-06,
+   "37": -4.68753347959705e-06,
+   "41": -5.805902853595057e-06
+  }
+ },
+ "S2_selected_milestones": {
+  "srlite": {
+   "selected_by_repetition": {
+    "7": 120,
+    "11": 120,
+    "13": 120,
+    "17": 120,
+    "19": 120,
+    "23": 120,
+    "29": 120,
+    "31": 120,
+    "37": 120,
+    "41": 120
+   },
+   "n_at_cap_120": 10,
+   "n": 10,
+   "counts": {
+    "20": 0,
+    "40": 0,
+    "80": 0,
+    "120": 10
+   },
+   "permitted_statement": "the lowest validation error among the milestones was at the 120-epoch cap in 10 of 10 repetitions"
+  },
+  "naf": {
+   "selected_by_repetition": {
+    "7": 120,
+    "11": 80,
+    "13": 80,
+    "17": 120,
+    "19": 80,
+    "23": 120,
+    "29": 80,
+    "31": 120,
+    "37": 120,
+    "41": 80
+   },
+   "n_at_cap_120": 5,
+   "n": 10,
+   "counts": {
+    "40": 0,
+    "80": 5,
+    "120": 5
+   },
+   "permitted_statement": "the lowest validation error among the milestones was at the 120-epoch cap in 5 of 10 repetitions"
+  }
+ },
+ "S3_trajectory_summary": {
+  "srlite_mean_val_l1_by_milestone": {
+   "5": 0.03699528745058078,
+   "20": 0.023531196914868602,
+   "40": 0.020456497645837856,
+   "80": 0.01732919794998349,
+   "120": 0.0161196429122195
+  },
+  "naf_mean_val_l1_by_milestone": {
+   "20": 0.032858933457721264,
+   "40": 0.03028448325401929,
+   "80": 0.02827317923409145,
+   "120": 0.028004301790613063
+  }
+ },
+ "S4_relative_change": {
+  "P1": {
+   "n": 10,
+   "mean": -0.5622474417437974,
+   "sd": 0.03370042954387994,
+   "t_quantile_0975": 2.262157162798205,
+   "df": 9,
+   "ci95": [
+    -0.5863552767521897,
+    -0.5381396067354051
+   ],
+   "n_negative": 10,
+   "n_positive": 0,
+   "n_zero": 0,
+   "per_repetition": {
+    "7": -0.5768791394469797,
+    "11": -0.5597542680093406,
+    "13": -0.593484808662511,
+    "17": -0.6064178130297879,
+    "19": -0.5237199091899375,
+    "23": -0.5118661800238183,
+    "29": -0.5541905389994751,
+    "31": -0.5602657262170258,
+    "37": -0.5297518326428233,
+    "41": -0.606144201216274
+   }
+  },
+  "P2": {
+   "n": 10,
+   "mean": -0.16070570658035072,
+   "sd": 0.0320432383871824,
+   "t_quantile_0975": 2.262157162798205,
+   "df": 9,
+   "ci95": [
+    -0.18362805845028596,
+    -0.13778335471041547
+   ],
+   "n_negative": 10,
+   "n_positive": 0,
+   "n_zero": 0,
+   "per_repetition": {
+    "7": -0.18616192632371698,
+    "11": -0.12766409090087014,
+    "13": -0.14172114981844242,
+    "17": -0.20153165544507518,
+    "19": -0.19274712975743327,
+    "23": -0.20450916119113485,
+    "29": -0.1470492861020242,
+    "31": -0.1198948228152657,
+    "37": -0.1474543360737632,
+    "41": -0.13832350737578117
+   }
+  }
+ },
+ "S6_training_randomisation": {
+  "11": {
+   "srlite": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.03624772630750783,
+    "repspecific_val_l1": 0.04589403810944859,
+    "env_control_shared_val_l1": 0.03623557016507739,
+    "repspecific_minus_archived_shared": 0.009646311801940755,
+    "env_control_minus_archived_shared": -1.2156142430441719e-05,
+    "repspecific_minus_env_control_shared": 0.009658467944371196
+   },
+   "joint": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.11843935903951083,
+    "repspecific_val_l1": 0.13360459408586756,
+    "env_control_shared_val_l1": 0.11843946365673663,
+    "repspecific_minus_archived_shared": 0.015165235046356723,
+    "env_control_minus_archived_shared": 1.0461722579901966e-07,
+    "repspecific_minus_env_control_shared": 0.015165130429130924,
+    "archived_shared_total_val_loss_eval": 0.736085832118988,
+    "repspecific_total_val_loss_eval": 0.7637690305709839,
+    "env_control_shared_total_val_loss_eval": 0.736087441444397
+   }
+  },
+  "13": {
+   "srlite": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.03954890532097899,
+    "repspecific_val_l1": 0.046542839388013846,
+    "env_control_shared_val_l1": 0.03955050126035964,
+    "repspecific_minus_archived_shared": 0.006993934067034857,
+    "env_control_minus_archived_shared": 1.5959393806497246e-06,
+    "repspecific_minus_env_control_shared": 0.006992338127654207
+   },
+   "joint": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.12419131760379357,
+    "repspecific_val_l1": 0.1372557598228739,
+    "env_control_shared_val_l1": 0.12419290549045754,
+    "repspecific_minus_archived_shared": 0.013064442219080347,
+    "env_control_minus_archived_shared": 1.5878866639756906e-06,
+    "repspecific_minus_env_control_shared": 0.013062854332416371,
+    "archived_shared_total_val_loss_eval": 0.6644782423973083,
+    "repspecific_total_val_loss_eval": 0.7365615367889404,
+    "env_control_shared_total_val_loss_eval": 0.6644729375839233
+   }
+  },
+  "17": {
+   "srlite": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.04298700917660092,
+    "repspecific_val_l1": 0.0435067037935255,
+    "env_control_shared_val_l1": 0.04298606580280939,
+    "repspecific_minus_archived_shared": 0.000519694616924582,
+    "env_control_minus_archived_shared": -9.433737915287566e-07,
+    "repspecific_minus_env_control_shared": 0.0005206379907161107
+   },
+   "joint": {
+    "status": "verified",
+    "archived_shared_val_l1": 0.09591052757106014,
+    "repspecific_val_l1": 0.10318531512527296,
+    "env_control_shared_val_l1": 0.09590956109197274,
+    "repspecific_minus_archived_shared": 0.007274787554212819,
+    "env_control_minus_archived_shared": -9.664790873997742e-07,
+    "repspecific_minus_env_control_shared": 0.007275754033300219,
+    "archived_shared_total_val_loss_eval": 0.7976812124252319,
+    "repspecific_total_val_loss_eval": 0.8600839972496033,
+    "env_control_shared_total_val_loss_eval": 0.7976773977279663
+   }
+  }
+ },
+ "repetitions_used": {
+  "srlite_P1_S1_S2_S4": [
+   7,
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41
+  ],
+  "naf_P2_S2_S4": [
+   7,
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41
+  ]
+ },
+ "mean_val_l1": {
+  "srlite_archived": 0.03699794072783789,
+  "srlite_long_selected": 0.0161196429122195,
+  "srlite_long_ep5": 0.03699528745058078,
+  "naf_refit_20ep": 0.032858933457721264,
+  "naf_long_selected": 0.02754159539669867
+ }
+}

@@ -1,0 +1,6 @@
+category,arm,setting,touch,hit,attained_rate,raw_contrast,feasible,candidates,bicubic_call_overlay
+learned_favouring_sr_lite_long,bicubic_reference,r3e-4_liberal_most,0,0,0.00030012119059435284,,,,
+learned_favouring_sr_lite_long,sr_lite_long,r3e-4_strict_fewest,1,0,0.0002997175903916908,0.0653061494231224,,14.0,drawn
+learned_favouring_naf_refit_long,bicubic_reference,r3e-4_liberal_most,0,0,0.0003002793172501688,,,,
+learned_favouring_naf_refit_long,naf_refit_long,r3e-4_strict_fewest,1,0,0.0002998792667691849,0.024083316326141357,,24.0,drawn
+detected_control_bicubic,bicubic_reference,r3e-4_strict_fewest,1,1,0.0002999721290454354,,,,

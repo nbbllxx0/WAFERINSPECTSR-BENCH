@@ -1,0 +1,1872 @@
+{
+ "sr_lite_arm": "sr_lite_long",
+ "naf_arm": "naf_refit_long",
+ "cases": [
+  {
+   "category": "main_before_after",
+   "rule": "ANALYSIS_PLAN.md 7.1",
+   "candidates_touch_miss": 160,
+   "candidates_touch_miss_with_attenuation": 82,
+   "branch": "touch_under_bicubic_miss_under_sr_lite_with_attenuation",
+   "key": [
+    17,
+    106
+   ],
+   "rank": 79,
+   "n": 160,
+   "arms": {
+    "bicubic": [
+     "residual",
+     "bicubic_reference"
+    ],
+    "sr_lite_submitted": [
+     "residual",
+     "sr_lite"
+    ],
+    "sr_lite_rule": [
+     "residual",
+     "sr_lite_long"
+    ],
+    "true_hr": [
+     "residual",
+     "true_hr"
+    ]
+   },
+   "named_settings": {
+    "bicubic": "r3e-4_strict_fewest",
+    "sr_lite_rule": "r3e-4_liberal_most"
+   },
+   "reduction_delta": 8.74251127243042e-05,
+   "repetition": 17,
+   "archive_index": 106,
+   "field": {
+    "field_id": "r17_f106",
+    "split": "test",
+    "layout": "line_space",
+    "family": "particle",
+    "pitch": 28,
+    "area_px": 49,
+    "area_bin": "lt64",
+    "contrast_kappa": 0.7028613984584808,
+    "contrast_tertile": "high",
+    "background_gradient": 0.04228610505309578,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "bicubic|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9939491152763367,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002999721290454354,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.7818601727485657,
+     "clean_p9997": 0.977042019367218,
+     "raw_contrast": 0.046299681067466736
+    },
+    "bicubic|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9939438104629517,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00030029433219323125,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.7818601727485657,
+     "clean_p9997": 0.977042019367218,
+     "raw_contrast": 0.046299681067466736
+    },
+    "bicubic|frozen_policy": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9983738660812378,
+     "attained_rate": 4.22768251922657e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.7818601727485657,
+     "clean_p9997": 0.977042019367218,
+     "raw_contrast": 0.046299681067466736
+    },
+    "sr_lite_submitted|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "sr_lite",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9873436689376831,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002998475102036952,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.43020570278167725,
+     "clean_p9997": 0.9010923504829407,
+     "raw_contrast": 0.043470606207847595
+    },
+    "sr_lite_submitted|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "sr_lite",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9873403310775757,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003001669810577302,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.43020570278167725,
+     "clean_p9997": 0.9010923504829407,
+     "raw_contrast": 0.043470606207847595
+    },
+    "sr_lite_submitted|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9971675276756287,
+     "attained_rate": 4.1966562302748205e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.43020570278167725,
+     "clean_p9997": 0.9010923504829407,
+     "raw_contrast": 0.043470606207847595
+    },
+    "sr_lite_rule|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9575015902519226,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.000300013799742465,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3935936391353607,
+     "clean_p9997": 0.9247904419898987,
+     "raw_contrast": 0.04621225595474243
+    },
+    "sr_lite_rule|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9575846195220947,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002996941279047867,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3935936391353607,
+     "clean_p9997": 0.9247904419898987,
+     "raw_contrast": 0.04621225595474243
+    },
+    "sr_lite_rule|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.25,
+     "threshold_tempered": 0.9917242527008057,
+     "attained_rate": 0.00012033302266257165,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3935936391353607,
+     "clean_p9997": 0.9247904419898987,
+     "raw_contrast": 0.04621225595474243
+    },
+    "true_hr|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "true_hr",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9683457612991333,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002997861232100492,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.7760024070739746,
+     "clean_p9997": 0.9163669943809509,
+     "raw_contrast": 0.16396909952163696
+    },
+    "true_hr|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "true_hr",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9682953953742981,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003001069420423713,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.7760024070739746,
+     "clean_p9997": 0.9163669943809509,
+     "raw_contrast": 0.16396909952163696
+    },
+    "true_hr|frozen_policy": {
+     "detector": "residual",
+     "arm": "true_hr",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.25,
+     "threshold_tempered": 0.9950560927391052,
+     "attained_rate": 9.181432821161214e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.7760024070739746,
+     "clean_p9997": 0.9163669943809509,
+     "raw_contrast": 0.16396909952163696
+    }
+   },
+   "case_id": "case00_main_before_after",
+   "crop": {
+    "top": 190,
+    "left": 158,
+    "side": 64,
+    "lr_top": 95,
+    "lr_left": 79,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case00_main_before_after"
+  },
+  {
+   "category": "nominal_miss_sr_lite_long",
+   "rule": "7.2 nominal miss: not touched at the method's 3e-4 liberal-most cut",
+   "n": 388,
+   "arms": {
+    "residual:sr_lite_long": [
+     "residual",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "residual:sr_lite_long": "r3e-4_liberal_most"
+   },
+   "key": [
+    23,
+    96
+   ],
+   "rank": 193,
+   "repetition": 23,
+   "archive_index": 96,
+   "field": {
+    "field_id": "r23_f096",
+    "split": "test",
+    "layout": "line_space",
+    "family": "particle",
+    "pitch": 28,
+    "area_px": 113,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.17054307460784912,
+    "contrast_tertile": "mid",
+    "background_gradient": 0.04363756147429826,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:sr_lite_long|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9501142501831055,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003001139474495754,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.12247025221586227,
+     "clean_p9997": 0.9282721877098083,
+     "raw_contrast": -0.004636108875274658
+    },
+    "residual:sr_lite_long|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9501913189888,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002997941529367376,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.12247025221586227,
+     "clean_p9997": 0.9282721877098083,
+     "raw_contrast": -0.004636108875274658
+    },
+    "residual:sr_lite_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.25,
+     "threshold_tempered": 0.9580201506614685,
+     "attained_rate": 3.6510007021501295e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.12247025221586227,
+     "clean_p9997": 0.9282721877098083,
+     "raw_contrast": -0.004636108875274658
+    }
+   },
+   "case_id": "case01_nominal_miss_sr_lite_long",
+   "crop": {
+    "top": 106,
+    "left": 186,
+    "side": 64,
+    "lr_top": 53,
+    "lr_left": 93,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case01_nominal_miss_sr_lite_long"
+  },
+  {
+   "category": "weak_miss_sr_lite_long",
+   "rule": "7.2 weak miss: not touched under the method's frozen policy",
+   "n": 234,
+   "arms": {
+    "residual:sr_lite_long": [
+     "residual",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "residual:sr_lite_long": "frozen_policy"
+   },
+   "key": [
+    37,
+    288
+   ],
+   "rank": 116,
+   "repetition": 37,
+   "archive_index": 288,
+   "field": {
+    "field_id": "r37_f288",
+    "split": "weak_test",
+    "layout": "line_space",
+    "family": "missing_pattern",
+    "pitch": 24,
+    "area_px": 324,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.06435683369636536,
+    "contrast_tertile": "low",
+    "background_gradient": 0.0435868184419985,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": false
+   },
+   "settings": {
+    "residual:sr_lite_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.5,
+     "threshold_tempered": 0.9767237901687622,
+     "attained_rate": 8.431573944903496e-05,
+     "rate_population": "weak held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3360319137573242,
+     "clean_p9997": 0.9236931204795837,
+     "raw_contrast": 0.035945385694503784
+    }
+   },
+   "case_id": "case02_weak_miss_sr_lite_long",
+   "crop": {
+    "top": 118,
+    "left": 62,
+    "side": 64,
+    "lr_top": 59,
+    "lr_left": 31,
+    "lr_side": 32,
+    "profile_row_in_crop": 34
+   },
+   "npz_prefix": "case02_weak_miss_sr_lite_long"
+  },
+  {
+   "category": "residue_miss_sr_lite_long",
+   "rule": "7.2 residue miss: not touched under the method's frozen policy",
+   "n": 233,
+   "arms": {
+    "residual:sr_lite_long": [
+     "residual",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "residual:sr_lite_long": "frozen_policy"
+   },
+   "key": [
+    37,
+    71
+   ],
+   "rank": 116,
+   "repetition": 37,
+   "archive_index": 71,
+   "field": {
+    "field_id": "r37_f071",
+    "split": "ood_test",
+    "layout": "contact_hole",
+    "family": "residue",
+    "pitch": 42,
+    "area_px": 451,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.09000009298324585,
+    "contrast_tertile": "low",
+    "background_gradient": 0.02222405928701019,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:sr_lite_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.5,
+     "threshold_tempered": 0.9767237901687622,
+     "attained_rate": 8.08848181566901e-05,
+     "rate_population": "residue held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.014042383059859276,
+     "clean_p9997": 0.9651325941085815,
+     "raw_contrast": 0.0007272660732269287
+    }
+   },
+   "case_id": "case03_residue_miss_sr_lite_long",
+   "crop": {
+    "top": 144,
+    "left": 50,
+    "side": 72,
+    "lr_top": 72,
+    "lr_left": 25,
+    "lr_side": 36,
+    "profile_row_in_crop": 37
+   },
+   "npz_prefix": "case03_residue_miss_sr_lite_long"
+  },
+  {
+   "category": "nominal_miss_naf_refit_long",
+   "rule": "7.2 nominal miss: not touched at the method's 3e-4 liberal-most cut",
+   "n": 346,
+   "arms": {
+    "residual:naf_refit_long": [
+     "residual",
+     "naf_refit_long"
+    ]
+   },
+   "named_settings": {
+    "residual:naf_refit_long": "r3e-4_liberal_most"
+   },
+   "key": [
+    11,
+    87
+   ],
+   "rank": 172,
+   "repetition": 11,
+   "archive_index": 87,
+   "field": {
+    "field_id": "r11_f087",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "particle",
+    "pitch": 30,
+    "area_px": 197,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.15538352727890015,
+    "contrast_tertile": "mid",
+    "background_gradient": 0.02754922627832214,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:naf_refit_long|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9727630019187927,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00030001345960179983,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.0900016501545906,
+     "clean_p9997": 0.9479541182518005,
+     "raw_contrast": 0.009111493825912476
+    },
+    "residual:naf_refit_long|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9727755188941956,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002996914805381665,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.0900016501545906,
+     "clean_p9997": 0.9479541182518005,
+     "raw_contrast": 0.009111493825912476
+    },
+    "residual:naf_refit_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9854106903076172,
+     "attained_rate": 0.00010311518762453572,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.0900016501545906,
+     "clean_p9997": 0.9479541182518005,
+     "raw_contrast": 0.009111493825912476
+    }
+   },
+   "case_id": "case04_nominal_miss_naf_refit_long",
+   "crop": {
+    "top": 130,
+    "left": 72,
+    "side": 64,
+    "lr_top": 65,
+    "lr_left": 36,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case04_nominal_miss_naf_refit_long"
+  },
+  {
+   "category": "weak_miss_naf_refit_long",
+   "rule": "7.2 weak miss: not touched under the method's frozen policy",
+   "n": 237,
+   "arms": {
+    "residual:naf_refit_long": [
+     "residual",
+     "naf_refit_long"
+    ]
+   },
+   "named_settings": {
+    "residual:naf_refit_long": "frozen_policy"
+   },
+   "key": [
+    13,
+    298
+   ],
+   "rank": 118,
+   "repetition": 13,
+   "archive_index": 298,
+   "field": {
+    "field_id": "r13_f298",
+    "split": "weak_test",
+    "layout": "line_space",
+    "family": "missing_pattern",
+    "pitch": 24,
+    "area_px": 396,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.06435683369636536,
+    "contrast_tertile": "low",
+    "background_gradient": 0.04734274911331266,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": false
+   },
+   "settings": {
+    "residual:naf_refit_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9778450727462769,
+     "attained_rate": 0.0003374641821416718,
+     "rate_population": "weak held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.30161216855049133,
+     "clean_p9997": 0.959058940410614,
+     "raw_contrast": -0.001725025475025177
+    }
+   },
+   "case_id": "case05_weak_miss_naf_refit_long",
+   "crop": {
+    "top": 144,
+    "left": 130,
+    "side": 64,
+    "lr_top": 72,
+    "lr_left": 65,
+    "lr_side": 32,
+    "profile_row_in_crop": 34
+   },
+   "npz_prefix": "case05_weak_miss_naf_refit_long"
+  },
+  {
+   "category": "residue_miss_naf_refit_long",
+   "rule": "7.2 residue miss: not touched under the method's frozen policy",
+   "n": 237,
+   "arms": {
+    "residual:naf_refit_long": [
+     "residual",
+     "naf_refit_long"
+    ]
+   },
+   "named_settings": {
+    "residual:naf_refit_long": "frozen_policy"
+   },
+   "key": [
+    37,
+    69
+   ],
+   "rank": 118,
+   "repetition": 37,
+   "archive_index": 69,
+   "field": {
+    "field_id": "r37_f069",
+    "split": "ood_test",
+    "layout": "contact_hole",
+    "family": "residue",
+    "pitch": 46,
+    "area_px": 397,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.09000009298324585,
+    "contrast_tertile": "low",
+    "background_gradient": 0.02018427861183643,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:naf_refit_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9849012494087219,
+     "attained_rate": 0.0002090058294257718,
+     "rate_population": "residue held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.08214712888002396,
+     "clean_p9997": 0.9759295582771301,
+     "raw_contrast": 0.004020571708679199
+    }
+   },
+   "case_id": "case06_residue_miss_naf_refit_long",
+   "crop": {
+    "top": 62,
+    "left": 108,
+    "side": 66,
+    "lr_top": 31,
+    "lr_left": 54,
+    "lr_side": 33,
+    "profile_row_in_crop": 34
+   },
+   "npz_prefix": "case06_residue_miss_naf_refit_long"
+  },
+  {
+   "category": "nominal_miss_deeplabv3",
+   "rule": "7.2 nominal miss: not touched at the method's 3e-4 liberal-most cut",
+   "n": 255,
+   "arms": {
+    "deeplabv3_direct:deeplabv3": [
+     "deeplabv3_direct",
+     "deeplabv3"
+    ]
+   },
+   "named_settings": {
+    "deeplabv3_direct:deeplabv3": "r3e-4_liberal_most"
+   },
+   "key": [
+    31,
+    73
+   ],
+   "rank": 127,
+   "repetition": 31,
+   "archive_index": 73,
+   "field": {
+    "field_id": "r31_f073",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "bridge",
+    "pitch": 38,
+    "area_px": 190,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.10038623213768005,
+    "contrast_tertile": "low",
+    "background_gradient": 0.02942523727208874,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "deeplabv3_direct:deeplabv3|r3e-4_liberal_most": {
+     "detector": "deeplabv3_direct",
+     "arm": "deeplabv3",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9498212337493896,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003001057881855188,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.024215824902057648,
+     "clean_p9997": 0.8091531991958618,
+     "raw_contrast": null
+    },
+    "deeplabv3_direct:deeplabv3|r3e-4_strict_fewest": {
+     "detector": "deeplabv3_direct",
+     "arm": "deeplabv3",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9499598145484924,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002997853690259911,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.024215824902057648,
+     "clean_p9997": 0.8091531991958618,
+     "raw_contrast": null
+    },
+    "deeplabv3_direct:deeplabv3|frozen_policy": {
+     "detector": "deeplabv3_direct",
+     "arm": "deeplabv3",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9805843234062195,
+     "attained_rate": 8.933599180572237e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.024215824902057648,
+     "clean_p9997": 0.8091531991958618,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case07_nominal_miss_deeplabv3",
+   "crop": {
+    "top": 166,
+    "left": 84,
+    "side": 70,
+    "lr_top": 83,
+    "lr_left": 42,
+    "lr_side": 35,
+    "profile_row_in_crop": 35
+   },
+   "npz_prefix": "case07_nominal_miss_deeplabv3"
+  },
+  {
+   "category": "weak_miss_deeplabv3",
+   "rule": "7.2 weak miss: not touched under the method's frozen policy",
+   "n": 238,
+   "arms": {
+    "deeplabv3_direct:deeplabv3": [
+     "deeplabv3_direct",
+     "deeplabv3"
+    ]
+   },
+   "named_settings": {
+    "deeplabv3_direct:deeplabv3": "frozen_policy"
+   },
+   "key": [
+    13,
+    298
+   ],
+   "rank": 118,
+   "repetition": 13,
+   "archive_index": 298,
+   "field": {
+    "field_id": "r13_f298",
+    "split": "weak_test",
+    "layout": "line_space",
+    "family": "missing_pattern",
+    "pitch": 24,
+    "area_px": 396,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.06435683369636536,
+    "contrast_tertile": "low",
+    "background_gradient": 0.04734274911331266,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": false
+   },
+   "settings": {
+    "deeplabv3_direct:deeplabv3|frozen_policy": {
+     "detector": "deeplabv3_direct",
+     "arm": "deeplabv3",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.978223443031311,
+     "attained_rate": 0.0,
+     "rate_population": "weak held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.4263087213039398,
+     "clean_p9997": 0.41530343890190125,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case08_weak_miss_deeplabv3",
+   "crop": {
+    "top": 144,
+    "left": 130,
+    "side": 64,
+    "lr_top": 72,
+    "lr_left": 65,
+    "lr_side": 32,
+    "profile_row_in_crop": 34
+   },
+   "npz_prefix": "case08_weak_miss_deeplabv3"
+  },
+  {
+   "category": "residue_miss_deeplabv3",
+   "rule": "7.2 residue miss: not touched under the method's frozen policy",
+   "n": 229,
+   "arms": {
+    "deeplabv3_direct:deeplabv3": [
+     "deeplabv3_direct",
+     "deeplabv3"
+    ]
+   },
+   "named_settings": {
+    "deeplabv3_direct:deeplabv3": "frozen_policy"
+   },
+   "key": [
+    41,
+    49
+   ],
+   "rank": 114,
+   "repetition": 41,
+   "archive_index": 49,
+   "field": {
+    "field_id": "r41_f049",
+    "split": "ood_test",
+    "layout": "contact_hole",
+    "family": "residue",
+    "pitch": 42,
+    "area_px": 587,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.09000009298324585,
+    "contrast_tertile": "low",
+    "background_gradient": 0.020165895615352147,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "deeplabv3_direct:deeplabv3|frozen_policy": {
+     "detector": "deeplabv3_direct",
+     "arm": "deeplabv3",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9615264534950256,
+     "attained_rate": 0.0,
+     "rate_population": "residue held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.7011041641235352,
+     "clean_p9997": 0.7240236401557922,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case09_residue_miss_deeplabv3",
+   "crop": {
+    "top": 122,
+    "left": 80,
+    "side": 92,
+    "lr_top": 61,
+    "lr_left": 40,
+    "lr_side": 46,
+    "profile_row_in_crop": 46
+   },
+   "npz_prefix": "case09_residue_miss_deeplabv3"
+  },
+  {
+   "category": "nominal_miss_joint",
+   "rule": "7.2 nominal miss: not touched at the method's 3e-4 liberal-most cut",
+   "n": 301,
+   "arms": {
+    "joint_fused:joint": [
+     "joint_fused",
+     "joint"
+    ]
+   },
+   "named_settings": {
+    "joint_fused:joint": "r3e-4_liberal_most"
+   },
+   "key": [
+    29,
+    96
+   ],
+   "rank": 150,
+   "repetition": 29,
+   "archive_index": 96,
+   "field": {
+    "field_id": "r29_f096",
+    "split": "test",
+    "layout": "line_space",
+    "family": "particle",
+    "pitch": 32,
+    "area_px": 317,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.16078001260757446,
+    "contrast_tertile": "mid",
+    "background_gradient": 0.033471585647843166,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "joint_fused:joint|r3e-4_liberal_most": {
+     "detector": "joint_fused",
+     "arm": "joint",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.682155430316925,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00030016434368414154,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.06755078583955765,
+     "clean_p9997": 0.5593120455741882,
+     "raw_contrast": null
+    },
+    "joint_fused:joint|r3e-4_strict_fewest": {
+     "detector": "joint_fused",
+     "arm": "joint",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.6821832656860352,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00029984469637020186,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.06755078583955765,
+     "clean_p9997": 0.5593120455741882,
+     "raw_contrast": null
+    },
+    "joint_fused:joint|frozen_policy": {
+     "detector": "joint_fused",
+     "arm": "joint",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.5,
+     "threshold_tempered": 0.7679729461669922,
+     "attained_rate": 0.0009463540007520075,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.06755078583955765,
+     "clean_p9997": 0.5593120455741882,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case10_nominal_miss_joint",
+   "crop": {
+    "top": 50,
+    "left": 180,
+    "side": 64,
+    "lr_top": 25,
+    "lr_left": 90,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case10_nominal_miss_joint"
+  },
+  {
+   "category": "weak_miss_joint",
+   "rule": "7.2 weak miss: not touched under the method's frozen policy",
+   "n": 216,
+   "arms": {
+    "joint_fused:joint": [
+     "joint_fused",
+     "joint"
+    ]
+   },
+   "named_settings": {
+    "joint_fused:joint": "frozen_policy"
+   },
+   "key": [
+    37,
+    284
+   ],
+   "rank": 107,
+   "repetition": 37,
+   "archive_index": 284,
+   "field": {
+    "field_id": "r37_f284",
+    "split": "weak_test",
+    "layout": "line_space",
+    "family": "particle",
+    "pitch": 32,
+    "area_px": 113,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.06306183338165283,
+    "contrast_tertile": "low",
+    "background_gradient": 0.038420983816203395,
+    "gradient_tertile": "mid",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "joint_fused:joint|frozen_policy": {
+     "detector": "joint_fused",
+     "arm": "joint",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.5,
+     "threshold_tempered": 0.8011895418167114,
+     "attained_rate": 0.0010165743154417603,
+     "rate_population": "weak held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.05280938744544983,
+     "clean_p9997": 0.619113028049469,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case11_weak_miss_joint",
+   "crop": {
+    "top": 104,
+    "left": 100,
+    "side": 64,
+    "lr_top": 52,
+    "lr_left": 50,
+    "lr_side": 32,
+    "profile_row_in_crop": 32
+   },
+   "npz_prefix": "case11_weak_miss_joint"
+  },
+  {
+   "category": "residue_miss_joint",
+   "rule": "7.2 residue miss: not touched under the method's frozen policy",
+   "n": 234,
+   "arms": {
+    "joint_fused:joint": [
+     "joint_fused",
+     "joint"
+    ]
+   },
+   "named_settings": {
+    "joint_fused:joint": "frozen_policy"
+   },
+   "key": [
+    37,
+    69
+   ],
+   "rank": 116,
+   "repetition": 37,
+   "archive_index": 69,
+   "field": {
+    "field_id": "r37_f069",
+    "split": "ood_test",
+    "layout": "contact_hole",
+    "family": "residue",
+    "pitch": 46,
+    "area_px": 397,
+    "area_bin": "ge256",
+    "contrast_kappa": 0.09000009298324585,
+    "contrast_tertile": "low",
+    "background_gradient": 0.02018427861183643,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "joint_fused:joint|frozen_policy": {
+     "detector": "joint_fused",
+     "arm": "joint",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.5,
+     "threshold_tempered": 0.8011895418167114,
+     "attained_rate": 0.004615478473233813,
+     "rate_population": "residue held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.03793105483055115,
+     "clean_p9997": 0.7381244897842407,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case12_residue_miss_joint",
+   "crop": {
+    "top": 62,
+    "left": 108,
+    "side": 66,
+    "lr_top": 31,
+    "lr_left": 54,
+    "lr_side": 33,
+    "profile_row_in_crop": 34
+   },
+   "npz_prefix": "case12_residue_miss_joint"
+  },
+  {
+   "category": "learned_favouring_sr_lite_long",
+   "rule": "7.2 learned-favouring: touched by the learned arm at its strict-fewest cut, not touched by bicubic at its liberal-most cut",
+   "n": 14,
+   "arms": {
+    "residual:sr_lite_long": [
+     "residual",
+     "sr_lite_long"
+    ],
+    "residual:bicubic_reference": [
+     "residual",
+     "bicubic_reference"
+    ]
+   },
+   "named_settings": {
+    "residual:sr_lite_long": "r3e-4_strict_fewest",
+    "residual:bicubic_reference": "r3e-4_liberal_most"
+   },
+   "key": [
+    13,
+    75
+   ],
+   "rank": 6,
+   "repetition": 13,
+   "archive_index": 75,
+   "field": {
+    "field_id": "r13_f075",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "gap",
+    "pitch": 38,
+    "area_px": 196,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.4999999552965164,
+    "contrast_tertile": "high",
+    "background_gradient": 0.018837238436342843,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:sr_lite_long|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9681823253631592,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002997175903916908,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.599758505821228,
+     "clean_p9997": 0.9764273762702942,
+     "raw_contrast": 0.0653061494231224
+    },
+    "residual:sr_lite_long|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9681545495986938,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003000380243361558,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.599758505821228,
+     "clean_p9997": 0.9764273762702942,
+     "raw_contrast": 0.0653061494231224
+    },
+    "residual:sr_lite_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.25,
+     "threshold_tempered": 0.9553171992301941,
+     "attained_rate": 0.00013274932413658347,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.599758505821228,
+     "clean_p9997": 0.9764273762702942,
+     "raw_contrast": 0.0653061494231224
+    },
+    "residual:bicubic_reference|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.994202196598053,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00030012119059435284,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.6209843754768372,
+     "clean_p9997": 0.9910098314285278,
+     "raw_contrast": 0.02434106171131134
+    },
+    "residual:bicubic_reference|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.994208812713623,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00029980169034386463,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.6209843754768372,
+     "clean_p9997": 0.9910098314285278,
+     "raw_contrast": 0.02434106171131134
+    },
+    "residual:bicubic_reference|frozen_policy": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.99770587682724,
+     "attained_rate": 8.088741818917007e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.6209843754768372,
+     "clean_p9997": 0.9910098314285278,
+     "raw_contrast": 0.02434106171131134
+    }
+   },
+   "case_id": "case13_learned_favouring_sr_lite_long",
+   "crop": {
+    "top": 138,
+    "left": 70,
+    "side": 64,
+    "lr_top": 69,
+    "lr_left": 35,
+    "lr_side": 32,
+    "profile_row_in_crop": 32
+   },
+   "npz_prefix": "case13_learned_favouring_sr_lite_long"
+  },
+  {
+   "category": "learned_favouring_naf_refit_long",
+   "rule": "7.2 learned-favouring: touched by the learned arm at its strict-fewest cut, not touched by bicubic at its liberal-most cut",
+   "n": 24,
+   "arms": {
+    "residual:naf_refit_long": [
+     "residual",
+     "naf_refit_long"
+    ],
+    "residual:bicubic_reference": [
+     "residual",
+     "bicubic_reference"
+    ]
+   },
+   "named_settings": {
+    "residual:naf_refit_long": "r3e-4_strict_fewest",
+    "residual:bicubic_reference": "r3e-4_liberal_most"
+   },
+   "key": [
+    31,
+    87
+   ],
+   "rank": 11,
+   "repetition": 31,
+   "archive_index": 87,
+   "field": {
+    "field_id": "r31_f087",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "particle",
+    "pitch": 30,
+    "area_px": 253,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.2365754246711731,
+    "contrast_tertile": "mid",
+    "background_gradient": 0.029662250604920178,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:naf_refit_long|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9727427959442139,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002998792667691849,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.2400493174791336,
+     "clean_p9997": 0.9571153521537781,
+     "raw_contrast": 0.024083316326141357
+    },
+    "residual:naf_refit_long|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9727334380149841,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003001991103784537,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.2400493174791336,
+     "clean_p9997": 0.9571153521537781,
+     "raw_contrast": 0.024083316326141357
+    },
+    "residual:naf_refit_long|frozen_policy": {
+     "detector": "residual",
+     "arm": "naf_refit_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9789515137672424,
+     "attained_rate": 0.00017386155785598044,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.2400493174791336,
+     "clean_p9997": 0.9571153521537781,
+     "raw_contrast": 0.024083316326141357
+    },
+    "residual:bicubic_reference|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9945812821388245,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003002793172501688,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3465707004070282,
+     "clean_p9997": 0.9933314323425293,
+     "raw_contrast": 0.001357346773147583
+    },
+    "residual:bicubic_reference|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9945967197418213,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002999588980906411,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3465707004070282,
+     "clean_p9997": 0.9933314323425293,
+     "raw_contrast": 0.001357346773147583
+    },
+    "residual:bicubic_reference|frozen_policy": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9984161853790283,
+     "attained_rate": 5.457890246461373e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.3465707004070282,
+     "clean_p9997": 0.9933314323425293,
+     "raw_contrast": 0.001357346773147583
+    }
+   },
+   "case_id": "case14_learned_favouring_naf_refit_long",
+   "crop": {
+    "top": 150,
+    "left": 56,
+    "side": 64,
+    "lr_top": 75,
+    "lr_left": 28,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case14_learned_favouring_naf_refit_long"
+  },
+  {
+   "category": "detected_control_shared",
+   "rule": "7.2 detected control: localised hit by bicubic and by SR-lite at their strict-fewest cuts",
+   "n": 0,
+   "arms": {
+    "residual:bicubic_reference": [
+     "residual",
+     "bicubic_reference"
+    ],
+    "residual:sr_lite_long": [
+     "residual",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "residual:bicubic_reference": "r3e-4_strict_fewest",
+    "residual:sr_lite_long": "r3e-4_strict_fewest"
+   },
+   "empty": true,
+   "case_id": "case15_detected_control_shared"
+  },
+  {
+   "category": "detected_control_bicubic",
+   "rule": "7.2 detected control: localised hit by bicubic at its strict-fewest cut",
+   "n": 15,
+   "arms": {
+    "residual:bicubic_reference": [
+     "residual",
+     "bicubic_reference"
+    ]
+   },
+   "named_settings": {
+    "residual:bicubic_reference": "r3e-4_strict_fewest"
+   },
+   "key": [
+    17,
+    95
+   ],
+   "rank": 7,
+   "repetition": 17,
+   "archive_index": 95,
+   "field": {
+    "field_id": "r17_f095",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "gap",
+    "pitch": 30,
+    "area_px": 64,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.4999999552965164,
+    "contrast_tertile": "high",
+    "background_gradient": 0.025583890170619353,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "residual:bicubic_reference|r3e-4_strict_fewest": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9939491152763367,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0002999721290454354,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.8432363271713257,
+     "clean_p9997": 0.9955348968505859,
+     "raw_contrast": 0.053534626960754395
+    },
+    "residual:bicubic_reference|r3e-4_liberal_most": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9939438104629517,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00030029433219323125,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 1,
+     "hit": 1,
+     "defect_score_median": 0.8432363271713257,
+     "clean_p9997": 0.9955348968505859,
+     "raw_contrast": 0.053534626960754395
+    },
+    "residual:bicubic_reference|frozen_policy": {
+     "detector": "residual",
+     "arm": "bicubic_reference",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 1.0,
+     "threshold_tempered": 0.9983738660812378,
+     "attained_rate": 4.22768251922657e-05,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": true,
+     "touch": 1,
+     "hit": 0,
+     "defect_score_median": 0.8432363271713257,
+     "clean_p9997": 0.9955348968505859,
+     "raw_contrast": 0.053534626960754395
+    }
+   },
+   "case_id": "case16_detected_control_bicubic",
+   "crop": {
+    "top": 58,
+    "left": 112,
+    "side": 64,
+    "lr_top": 29,
+    "lr_left": 56,
+    "lr_side": 32,
+    "profile_row_in_crop": 32
+   },
+   "npz_prefix": "case16_detected_control_bicubic"
+  },
+  {
+   "category": "nominal_miss_det2_sr_lite_long",
+   "rule": "7.2 addendum: second detector, not touched at the 3e-4 liberal-most cut",
+   "n": 329,
+   "arms": {
+    "second_detector_hr_unet:sr_lite_long": [
+     "second_detector_hr_unet",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "second_detector_hr_unet:sr_lite_long": "r3e-4_liberal_most"
+   },
+   "key": [
+    41,
+    87
+   ],
+   "rank": 164,
+   "repetition": 41,
+   "archive_index": 87,
+   "field": {
+    "field_id": "r41_f087",
+    "split": "test",
+    "layout": "contact_hole",
+    "family": "particle",
+    "pitch": 30,
+    "area_px": 81,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.15890228748321533,
+    "contrast_tertile": "mid",
+    "background_gradient": 0.033439528798558917,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "second_detector_hr_unet:sr_lite_long|r3e-4_liberal_most": {
+     "detector": "second_detector_hr_unet",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_liberal_most",
+     "tau_native": 0.9999708533287048,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.0003005024955083971,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.018437625840306282,
+     "clean_p9997": 0.9920763969421387,
+     "raw_contrast": null
+    },
+    "second_detector_hr_unet:sr_lite_long|r3e-4_strict_fewest": {
+     "detector": "second_detector_hr_unet",
+     "arm": "sr_lite_long",
+     "setting": "r3e-4_strict_fewest",
+     "tau_native": 0.9999710321426392,
+     "temperature": null,
+     "threshold_tempered": null,
+     "attained_rate": 0.00029921706643101635,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": false,
+     "frozen_policy_feasible_heldout": null,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.018437625840306282,
+     "clean_p9997": 0.9920763969421387,
+     "raw_contrast": null
+    },
+    "second_detector_hr_unet:sr_lite_long|frozen_policy": {
+     "detector": "second_detector_hr_unet",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.5,
+     "threshold_tempered": 0.9999996423721313,
+     "attained_rate": 0.0017634183300378064,
+     "rate_population": "nominal held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.018437625840306282,
+     "clean_p9997": 0.9920763969421387,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case17_nominal_miss_det2_sr_lite_long",
+   "crop": {
+    "top": 174,
+    "left": 128,
+    "side": 64,
+    "lr_top": 87,
+    "lr_left": 64,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case17_nominal_miss_det2_sr_lite_long"
+  },
+  {
+   "category": "weak_miss_det2_sr_lite_long",
+   "rule": "7.2 addendum: second detector, weak miss under its frozen policy",
+   "n": 222,
+   "arms": {
+    "second_detector_hr_unet:sr_lite_long": [
+     "second_detector_hr_unet",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "second_detector_hr_unet:sr_lite_long": "frozen_policy"
+   },
+   "key": [
+    37,
+    285
+   ],
+   "rank": 110,
+   "repetition": 37,
+   "archive_index": 285,
+   "field": {
+    "field_id": "r37_f285",
+    "split": "weak_test",
+    "layout": "contact_hole",
+    "family": "particle",
+    "pitch": 28,
+    "area_px": 113,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.0626186728477478,
+    "contrast_tertile": "low",
+    "background_gradient": 0.029487298908067006,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "second_detector_hr_unet:sr_lite_long|frozen_policy": {
+     "detector": "second_detector_hr_unet",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.75,
+     "threshold_tempered": 0.9998976588249207,
+     "attained_rate": 0.002276911164928199,
+     "rate_population": "weak held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.021631399169564247,
+     "clean_p9997": 0.991976797580719,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case18_weak_miss_det2_sr_lite_long",
+   "crop": {
+    "top": 156,
+    "left": 172,
+    "side": 64,
+    "lr_top": 78,
+    "lr_left": 86,
+    "lr_side": 32,
+    "profile_row_in_crop": 32
+   },
+   "npz_prefix": "case18_weak_miss_det2_sr_lite_long"
+  },
+  {
+   "category": "residue_miss_det2_sr_lite_long",
+   "rule": "7.2 addendum: second detector, residue miss under its frozen policy",
+   "n": 200,
+   "arms": {
+    "second_detector_hr_unet:sr_lite_long": [
+     "second_detector_hr_unet",
+     "sr_lite_long"
+    ]
+   },
+   "named_settings": {
+    "second_detector_hr_unet:sr_lite_long": "frozen_policy"
+   },
+   "key": [
+    37,
+    51
+   ],
+   "rank": 99,
+   "repetition": 37,
+   "archive_index": 51,
+   "field": {
+    "field_id": "r37_f051",
+    "split": "ood_test",
+    "layout": "contact_hole",
+    "family": "residue",
+    "pitch": 42,
+    "area_px": 167,
+    "area_bin": "64to255",
+    "contrast_kappa": 0.09000009298324585,
+    "contrast_tertile": "low",
+    "background_gradient": 0.01907533731470662,
+    "gradient_tertile": "low",
+    "train_pitch_novel": true
+   },
+   "settings": {
+    "second_detector_hr_unet:sr_lite_long|frozen_policy": {
+     "detector": "second_detector_hr_unet",
+     "arm": "sr_lite_long",
+     "setting": "frozen_policy",
+     "tau_native": null,
+     "temperature": 0.75,
+     "threshold_tempered": 0.9998976588249207,
+     "attained_rate": 0.014559381264782687,
+     "rate_population": "residue held-out fields",
+     "outside_tolerance": null,
+     "frozen_policy_feasible_heldout": false,
+     "touch": 0,
+     "hit": 0,
+     "defect_score_median": 0.040091902017593384,
+     "clean_p9997": 0.999799907207489,
+     "raw_contrast": null
+    }
+   },
+   "case_id": "case19_residue_miss_det2_sr_lite_long",
+   "crop": {
+    "top": 26,
+    "left": 160,
+    "side": 64,
+    "lr_top": 13,
+    "lr_left": 80,
+    "lr_side": 32,
+    "profile_row_in_crop": 33
+   },
+   "npz_prefix": "case19_residue_miss_det2_sr_lite_long"
+  }
+ ],
+ "scope": "full (core plus second-detector addendum)",
+ "category_counts": {
+  "categories": 20,
+  "populated": 19,
+  "empty": [
+   "detected_control_shared"
+  ],
+  "addendum_categories": [
+   "nominal_miss_det2_sr_lite_long",
+   "weak_miss_det2_sr_lite_long",
+   "residue_miss_det2_sr_lite_long"
+  ]
+ },
+ "checks": {
+  "selection_repeated_identically": true,
+  "illustrated_calls_recomputed": 52,
+  "illustrated_call_mismatches": [],
+  "core_cases_equal_core_manifest": true,
+  "pass": true
+ },
+ "independence_note": "Selection uses only per-component calls, raw residual contrasts, injected contrast and field identity; no prevalence statement uses a selected case.",
+ "grey_limits_note": "Use common grey limits across LR, HR, defect-free render and reconstructions of a case."
+}

@@ -1,0 +1,7 @@
+category,arm,setting,touch,hit,attained_rate,raw_contrast,feasible,candidates,bicubic_call_overlay
+nominal_miss_sr_lite_long,sr_lite_long,r3e-4_liberal_most,0,0,0.0003001139474495754,-0.004636108875274658,,388,omitted
+weak_miss_sr_lite_long,sr_lite_long,frozen_policy,0,0,8.431573944903496e-05,0.035945385694503784,True,234,omitted
+residue_miss_sr_lite_long,sr_lite_long,frozen_policy,0,0,8.08848181566901e-05,0.0007272660732269287,True,233,omitted
+nominal_miss_naf_refit_long,naf_refit_long,r3e-4_liberal_most,0,0,0.00030001345960179983,0.009111493825912476,,346,omitted
+weak_miss_naf_refit_long,naf_refit_long,frozen_policy,0,0,0.0003374641821416718,-0.001725025475025177,True,237,omitted
+residue_miss_naf_refit_long,naf_refit_long,frozen_policy,0,0,0.0002090058294257718,0.004020571708679199,True,237,omitted

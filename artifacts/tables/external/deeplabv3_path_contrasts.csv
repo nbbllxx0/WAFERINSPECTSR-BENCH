@@ -1,0 +1,19 @@
+contrast,metric,population,mean,ci95_low,ci95_high,n_positive,n_negative,n_zero,recomputed_mean
+DeepLabV3 A - B (threshold arithmetic),image_macro_recall,"primary (4,590 / 4,364 / 226)",-1.4250219395554181e-08,-1.046769857858383e-07,7.617654699472994e-08,1,2,7,-1.4250219395554181e-08
+DeepLabV3 A - B (threshold arithmetic),class_macro_recall,"primary (4,590 / 4,364 / 226)",-3.103191488799603e-09,-2.2794928441265076e-08,1.6588545463665873e-08,1,2,7,-3.103191488799603e-09
+DeepLabV3 A - B (threshold arithmetic),clean_region_fpr,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+DeepLabV3 A - B (threshold arithmetic),verified_clean_crop_call_fraction,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+DeepLabV3 A - B (threshold arithmetic),false_alarms_per_verified_clean_field_min4,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+DeepLabV3 A - B (threshold arithmetic),false_alarms_per_positive_field_wholly_clean_min4,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+"DeepLabV3 B - C (score order, fixed forward calibration)",image_macro_recall,"primary (4,590 / 4,364 / 226)",-0.0059295409577512,-0.008751227787435109,-0.0031078541280672913,0,10,0,-0.0059295409577512
+"DeepLabV3 B - C (score order, fixed forward calibration)",class_macro_recall,"primary (4,590 / 4,364 / 226)",-0.003469618524610133,-0.005128139253687792,-0.0018110977955324743,0,10,0,-0.0034696185246101325
+"DeepLabV3 B - C (score order, fixed forward calibration)",clean_region_fpr,"primary (4,590 / 4,364 / 226)",-1.743482212258968e-05,-2.8795599628715555e-05,-6.074044616463806e-06,0,10,0,-1.743482212258968e-05
+"DeepLabV3 B - C (score order, fixed forward calibration)",verified_clean_crop_call_fraction,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+"DeepLabV3 B - C (score order, fixed forward calibration)",false_alarms_per_verified_clean_field_min4,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+"DeepLabV3 B - C (score order, fixed forward calibration)",false_alarms_per_positive_field_wholly_clean_min4,"primary (4,590 / 4,364 / 226)",-6.874427131072411e-05,-0.00024239534159448286,0.00010490679897303464,1,4,5,-6.874427131072411e-05
+DeepLabV3 A - C (total legacy minus corrected),image_macro_recall,"primary (4,590 / 4,364 / 226)",-0.005929555207970596,-0.008751263133250175,-0.003107847282691017,0,10,0,-0.005929555207970595
+DeepLabV3 A - C (total legacy minus corrected),class_macro_recall,"primary (4,590 / 4,364 / 226)",-0.0034696216278016214,-0.005128148243034151,-0.0018110950125690916,0,10,0,-0.0034696216278016214
+DeepLabV3 A - C (total legacy minus corrected),clean_region_fpr,"primary (4,590 / 4,364 / 226)",-1.743482212258968e-05,-2.8795599628715555e-05,-6.074044616463806e-06,0,10,0,-1.743482212258968e-05
+DeepLabV3 A - C (total legacy minus corrected),verified_clean_crop_call_fraction,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+DeepLabV3 A - C (total legacy minus corrected),false_alarms_per_verified_clean_field_min4,"primary (4,590 / 4,364 / 226)",0.0,0.0,0.0,0,0,10,0.0
+DeepLabV3 A - C (total legacy minus corrected),false_alarms_per_positive_field_wholly_clean_min4,"primary (4,590 / 4,364 / 226)",-6.874427131072411e-05,-0.00024239534159448286,0.00010490679897303464,1,4,5,-6.874427131072411e-05

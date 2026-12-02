@@ -88,17 +88,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--run-dir",
         type=Path,
-        default=PROJECT_ROOT / "experiments" / "runs" / "tsm_seed_sweep",
+        default=PROJECT_ROOT / "experiments" / "runs" / "seed_sweep",
     )
     parser.add_argument(
         "--naf-dir",
         type=Path,
-        default=PROJECT_ROOT / "experiments" / "runs" / "tsm_seed_sweep",
+        default=PROJECT_ROOT / "experiments" / "runs" / "seed_sweep",
     )
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=PROJECT_ROOT / "outputs" / "tsm_unified_protocol",
+        default=PROJECT_ROOT / "outputs" / "unified_protocol",
     )
     parser.add_argument("--device", default="cuda")
     parser.add_argument(

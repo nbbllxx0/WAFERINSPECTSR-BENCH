@@ -1,0 +1,13 @@
+layout,family,split,archive_order_index,defect_px,hr_shape,lr_shape
+line_space,bridge,train,120,238,"(256, 256)","(128, 128)"
+line_space,gap,train,122,144,"(256, 256)","(128, 128)"
+line_space,missing_pattern,train,128,240,"(256, 256)","(128, 128)"
+line_space,particle,train,124,197,"(256, 256)","(128, 128)"
+line_space,scratch,train,126,499,"(256, 256)","(128, 128)"
+line_space,residue,ood_test,48,243,"(256, 256)","(128, 128)"
+contact_hole,bridge,train,121,60,"(256, 256)","(128, 128)"
+contact_hole,gap,train,123,64,"(256, 256)","(128, 128)"
+contact_hole,missing_pattern,train,129,192,"(256, 256)","(128, 128)"
+contact_hole,particle,train,125,317,"(256, 256)","(128, 128)"
+contact_hole,scratch,train,127,817,"(256, 256)","(128, 128)"
+contact_hole,residue,ood_test,49,303,"(256, 256)","(128, 128)"

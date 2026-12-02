@@ -1,0 +1,5 @@
+figure,arm,path,mean_synthetic_test_fpr,mean_external_fpr,mean_external_recall,external_feasible,aggregate_feasible
+fig_external_transfer,bicubic_reference,forward,6.036772113099775e-05,0.009346825492720218,0.01585652193575532,0,0
+fig_external_transfer,naf_refit,forward,0.00016651883725431004,0.007662206668452788,0.01082675380158404,1,1
+fig_external_transfer,sr_lite,forward,1.943080132175214e-05,0.0002868996661104803,0.05334192196308215,8,8
+fig_external_transfer,deeplabv3,C,0.00017431396579038874,0.00022058877910291884,0.15054751159820592,7,7

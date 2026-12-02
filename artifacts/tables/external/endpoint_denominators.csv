@@ -1,0 +1,17 @@
+endpoint,membership,fields,pixels,note
+global clean-region FPR,primary,4590,290309576,positive + verified clean; clean-region pixels
+mask-positive image recall,primary,4364,7778722,defect pixels
+"class-macro recall, class 1",primary,55,,classes 1-5 kept explicit
+"class-macro recall, class 2",primary,8,,classes 1-5 kept explicit
+"class-macro recall, class 3",primary,4008,,classes 1-5 kept explicit
+"class-macro recall, class 4",primary,289,,classes 1-5 kept explicit
+"class-macro recall, class 5",primary,4,,classes 1-5 kept explicit
+verified-clean crop calls and false alarms,primary,226,14811136,class 6 with empty 256x256 mask; clean-region pixels
+global clean-region FPR,legacy sensitivity,4591,,all loaded rows
+image recall (mask-only),legacy sensitivity,4365,,includes the excluded class-6 field
+"class-macro recall, class 1",legacy sensitivity,55,,
+"class-macro recall, class 2",legacy sensitivity,8,,
+"class-macro recall, class 3",legacy sensitivity,4008,,
+"class-macro recall, class 4",legacy sensitivity,289,,
+"class-macro recall, class 5",legacy sensitivity,4,,
+no-defect crop calls (class-only),legacy sensitivity,227,,includes the excluded class-6 field

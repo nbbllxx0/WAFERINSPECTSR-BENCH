@@ -13,3 +13,7 @@ checkpoints/
 *.onnx
 *.npz
 
+
+# Evidence companion: the score records and the image-plate crops are part of the release
+!artifacts/score_records/*.npz
+!artifacts/tables/illustrations/*.npz

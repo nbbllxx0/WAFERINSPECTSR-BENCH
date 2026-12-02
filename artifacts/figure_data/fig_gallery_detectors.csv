@@ -1,0 +1,10 @@
+category,detector,arm,setting,touch,hit,attained_rate,feasible,outside_tolerance,candidates,family,layout,area_px
+nominal_miss_deeplabv3,deeplabv3_direct,deeplabv3,r3e-4_liberal_most,0,0,0.0003001057881855188,,False,255,bridge,contact_hole,190
+weak_miss_deeplabv3,deeplabv3_direct,deeplabv3,frozen_policy,0,0,0.0,True,,238,missing_pattern,line_space,396
+residue_miss_deeplabv3,deeplabv3_direct,deeplabv3,frozen_policy,0,0,0.0,True,,229,residue,contact_hole,587
+nominal_miss_joint,joint_fused,joint,r3e-4_liberal_most,0,0,0.00030016434368414154,,False,301,particle,line_space,317
+weak_miss_joint,joint_fused,joint,frozen_policy,0,0,0.0010165743154417603,False,,216,particle,line_space,113
+residue_miss_joint,joint_fused,joint,frozen_policy,0,0,0.004615478473233813,False,,234,residue,contact_hole,397
+nominal_miss_det2_sr_lite_long,second_detector_hr_unet,sr_lite_long,r3e-4_liberal_most,0,0,0.0003005024955083971,,False,329,particle,contact_hole,81
+weak_miss_det2_sr_lite_long,second_detector_hr_unet,sr_lite_long,frozen_policy,0,0,0.002276911164928199,False,,222,particle,contact_hole,113
+residue_miss_det2_sr_lite_long,second_detector_hr_unet,sr_lite_long,frozen_policy,0,0,0.014559381264782687,False,,200,residue,contact_hole,167

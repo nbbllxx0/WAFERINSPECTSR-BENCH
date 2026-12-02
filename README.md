@@ -1,67 +1,86 @@
 # WaferInspectSR-Bench
 
-WaferInspectSR-Bench is the reference code release for evaluating super-resolution under semiconductor inspection constraints. It measures downstream defect recall together with clean-region false-positive behavior, weak-defect sensitivity, calibration, and abstention risk.
+WaferInspectSR-Bench is the code and evidence companion of the manuscript
+"Does super-resolution preserve defect evidence? A low-false-call benchmark for semiconductor inspection"
+(Shaoliang Yang and Jun Wang), prepared for the *Journal of Micro/Nanopatterning, Materials, and Metrology* (JM3).
 
-**Paper:** [Does Super-Resolution Preserve Defect Evidence? A Low-False-Call Benchmark for Semiconductor Inspection](https://arxiv.org/abs/2607.17401) (arXiv:2607.17401)
+Preprint: https://arxiv.org/abs/2607.17401
 
-The accompanying manuscript's central protocol is deliberately conservative: candidate operating points are fit on `val_calib`, selected on the disjoint `clean_calib` split, frozen, and then evaluated once on held-out test data. The release includes the corrected no-test-feedback operating-point sweep used for that audit.
+The repository holds:
 
-## Included
+- the benchmark package (`src/waferinspectsr/`): synthetic data generator, degradation model, reconstruction and
+  detector models, metrics and operating-point protocol;
+- the training and evaluation entry points (`scripts/`) and their configurations (`configs/`);
+- the evidence companion of the revised manuscript (`companion/`, `artifacts/`, `data_display_manifest.csv`): the
+  frozen scorer, the derived artifacts behind every table and figure of the revised manuscript and its supplement,
+  and the commands that regenerate or verify each of them;
+- deterministic tests (`tests/`).
 
-- `src/waferinspectsr/`: benchmark, degradation, model, metric, and protocol implementation.
-- `configs/`: smoke, default, scaled, ablation, pretrained-model, and stable TSM manuscript configurations.
-- `scripts/`: data preparation, training, unified-protocol evaluation, external SEM stress, robustness, and protocol-audit entry points.
-- `tests/`: deterministic unit and smoke tests.
+## Install
 
-Datasets, generated tensors, model checkpoints, experiment outputs, manuscript sources, and figure-generation code are intentionally not included. This boundary keeps the public repository focused on executable benchmark code and avoids redistributing third-party data or large artifacts. The exact code path, canonical seeds, configuration, and commands used for the IEEE TSM manuscript are documented in [TSM_REPRODUCIBILITY.md](TSM_REPRODUCIBILITY.md).
-
-## Installation
-
-Python 3.10 or newer is required. The manuscript DeepLabV3 path also requires torchvision; install the optional tsm dependency group for that workflow.
+Python 3.10 or newer.
 
 ```bash
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev,companion]"      # add ,jm3 for the DeepLabV3 path (torchvision)
 pytest
 ```
 
-Optional pretrained-SR adapters require:
+## Check the revised manuscript's tables and figures
+
+Run from the repository root. The checks need no GPU and no checkpoint; together they take a few minutes on a CPU.
 
 ```bash
-python -m pip install -e ".[dev,pretrained]"
+# every display except the Carinthia-S preparation check (no download needed)
+python companion/check_displays.py --out outputs/display_check
+# every display, including the Carinthia-S preparation check against your download (see docs/CARINTHIA_S.md)
+python companion/check_displays.py --out outputs/display_check --carinthia-root <folder> --carinthia-zip <data.zip>
 ```
 
-## Smoke workflow
+This runs every command of `data_display_manifest.csv` and reports each display as passed or failed. Without the
+Carinthia-S download, the preparation check is skipped and the external-populations table is reported as
+`passed_external_part_not_run`; its staged table values are still checked. The commands can also be run one at a time:
 
 ```bash
-python scripts/prepare_sample_data.py --config configs/smoke.yaml
-python scripts/run_baselines.py --input data/generated/smoke/samples.npz --output outputs/baselines.json --matched-fpr 0.01
-python scripts/train_dpu_wafersr.py --input data/generated/smoke/samples.npz --output outputs/dpu_wafersr.pt --epochs 1 --device auto
-pytest
+# all-cut localised-hit bounds and strict-cut counts, regenerated from the sparse score records
+python companion/regenerate_bounds.py --records artifacts/score_records --tables artifacts/tables/common_rate --out outputs/regenerated
+# plotted values of the figures, against the staged result tables (for the fit figure: milestone means and selected points)
+python companion/verify_figure_data.py --artifacts artifacts --out outputs/figure_data_check.json
+# fit figure redrawn from every staged trajectory row; compare the redrawn page with the published figure
+python companion/draw_fit_trajectories.py --out outputs/fit_trajectories
+# numeric table values recomputed from the per-repetition or per-defect rows the release holds, and decision
+# labels re-derived with the frozen rules (CONTENTS.md names the columns not checked); the optional label-coverage
+# file lists every denoising decision label with the rule used to re-derive it
+python companion/verify_tables.py --artifacts artifacts --out outputs/table_check.json --label-coverage outputs/denoising_label_coverage.csv
+# image crops of the before/after figure and the galleries, against the generated benchmark and the score records,
+# then the four image figures redrawn from the crops (needs the generated samples of the ten repetitions)
+python companion/generate_benchmark.py --seeds 7,11,13,17,19,23,29,31,37,41 --out outputs/generated
+python companion/check_illustrations.py --generated outputs/generated --records artifacts/score_records --out outputs/illustration_check.json
+python companion/draw_plates.py --out outputs/plates
+# dataset-examples figure: panel arrays against the archived arrays, then the figure redrawn
+python companion/check_dataset_examples.py --samples outputs/generated/seed_7/samples.npz --out outputs/dataset_examples_check.json --plot-out outputs/dataset_examples
 ```
 
-Generated data and outputs are ignored by Git. Use `--help` on each script for its full interface.
-
-## Leak-free operating-point audit
-
-The manuscript uses ten canonical seeds and a target clean-region FPR of `3e-4`. Candidate thresholds are fitted without test feedback, selected by clean calibration feasibility, and only then scored on the test split. The complete code-only workflow is in [TSM_REPRODUCIBILITY.md](TSM_REPRODUCIBILITY.md):
-
-```bash
-python scripts/sweep_matched_fpr_offline.py --run-dir experiments/runs/tsm_seed_sweep --output-dir outputs/tsm_dpu_transfer --device cuda
-```
-
-This audit found that clean-calibration feasibility did not transfer to the held-out test split for DPU-WaferSR (10/10 feasible on `clean_calib`, 0/10 feasible on test). The paper therefore reports this as a failed constraint-transfer result rather than a matched-FPR performance gain.
+`data_display_manifest.csv` maps each table and figure to its command, its source rows, its staged inputs or
+documented external download, and the expected output. `CONTENTS.md` lists the files and states what is and is not
+reproduced.
 
 ## Data
 
-The synthetic benchmark can be generated locally with the included scripts. Carinthia-S remains governed by its original dataset terms and must be obtained separately. No third-party data are redistributed here.
+- **Synthetic benchmark.** The generator rebuilds the benchmark samples of every repetition exactly:
+  `python companion/generate_benchmark.py --seeds 7 --out data/generated` (see `REPRODUCIBILITY.md`).
+  Generated data are not stored in the repository.
+- **Carinthia-S** (external stress test) is used under CC BY 4.0 and is not redistributed. `docs/CARINTHIA_S.md`
+  gives the credit, the licence, the download, the preparation changes and a check of a fresh download against the
+  audited field list.
 
-## License
+## Licence
 
-Code in this repository is released under the MIT License. Dataset and external checkpoint licenses remain with their respective owners.
+The code is released under the MIT License (`LICENSE`). Carinthia-S and its parent dataset remain under their own
+licence (CC BY 4.0). The entries in `artifacts/` derived from Carinthia-S (`artifacts/external_inputs/` and the
+external-test tables in `artifacts/tables/external/`) are adapted material: they carry the credit, licence link and
+list of changes in `docs/CARINTHIA_S.md`.
 
 ## Citation
-
-Please cite the accompanying manuscript:
 
 ```bibtex
 @misc{yang2026superresolution,
@@ -75,4 +94,3 @@ Please cite the accompanying manuscript:
   url = {https://arxiv.org/abs/2607.17401}
 }
 ```
-
