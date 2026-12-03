@@ -1,0 +1,206 @@
+panel,row_label,fields,column,displayed
+a,SR-lite (5 epochs),Nominal,Raw contrast,"-0.00161 [-0.00376, 0.00054]"
+a,SR-lite (5 epochs),Nominal,Whole,2.85
+a,SR-lite (5 epochs),Nominal,Defect,1.28
+a,SR-lite (5 epochs),Weak,Raw contrast,"0.00427 [0.00246, 0.00609]"
+a,SR-lite (5 epochs),Weak,Whole,3.07
+a,SR-lite (5 epochs),Weak,Defect,2.46
+a,SR-lite (longer fit),Nominal,Raw contrast,"-0.00310 [-0.00656, 0.00035]"
+a,SR-lite (longer fit),Nominal,Whole,7.97
+a,SR-lite (longer fit),Nominal,Defect,2.68
+a,SR-lite (longer fit),Weak,Raw contrast,"0.00458 [0.00311, 0.00605]"
+a,SR-lite (longer fit),Weak,Whole,8.96
+a,SR-lite (longer fit),Weak,Defect,4.63
+a,"NAF (refit, 20 epochs)",Nominal,Raw contrast,"0.00017 [-0.00282, 0.00316]"
+a,"NAF (refit, 20 epochs)",Nominal,Whole,3.95
+a,"NAF (refit, 20 epochs)",Nominal,Defect,1.43
+a,"NAF (refit, 20 epochs)",Weak,Raw contrast,"0.00286 [0.00123, 0.00448]"
+a,"NAF (refit, 20 epochs)",Weak,Whole,4.32
+a,"NAF (refit, 20 epochs)",Weak,Defect,3.45
+a,"NAF (refit, longer fit)",Nominal,Raw contrast,"-0.00267 [-0.00437, -0.00097]"
+a,"NAF (refit, longer fit)",Nominal,Whole,5.02
+a,"NAF (refit, longer fit)",Nominal,Defect,1.89
+a,"NAF (refit, longer fit)",Weak,Raw contrast,"0.00340 [0.00211, 0.00469]"
+a,"NAF (refit, longer fit)",Weak,Whole,5.38
+a,"NAF (refit, longer fit)",Weak,Defect,3.92
+b,SR-lite (5 epochs),Nominal,Defect median,"-0.233 [-0.250, -0.217]"
+b,SR-lite (5 epochs),Nominal,Clean 99.97th pct.,"-0.026 [-0.033, -0.019]"
+b,SR-lite (5 epochs),Nominal,Score ratio,"-0.224 [-0.242, -0.207]"
+b,SR-lite (5 epochs),Weak,Defect median,"-0.082 [-0.100, -0.064]"
+b,SR-lite (5 epochs),Weak,Clean 99.97th pct.,"-0.030 [-0.035, -0.025]"
+b,SR-lite (5 epochs),Weak,Score ratio,"-0.076 [-0.096, -0.056]"
+b,SR-lite (longer fit),Nominal,Defect median,"-0.313 [-0.335, -0.292]"
+b,SR-lite (longer fit),Nominal,Clean 99.97th pct.,"-0.055 [-0.057, -0.052]"
+b,SR-lite (longer fit),Nominal,Score ratio,"-0.309 [-0.332, -0.287]"
+b,SR-lite (longer fit),Weak,Defect median,"-0.134 [-0.158, -0.110]"
+b,SR-lite (longer fit),Weak,Clean 99.97th pct.,"-0.060 [-0.063, -0.057]"
+b,SR-lite (longer fit),Weak,Score ratio,"-0.127 [-0.153, -0.102]"
+b,"NAF (refit, 20 epochs)",Nominal,Defect median,"-0.249 [-0.272, -0.227]"
+b,"NAF (refit, 20 epochs)",Nominal,Clean 99.97th pct.,"-0.013 [-0.016, -0.010]"
+b,"NAF (refit, 20 epochs)",Nominal,Score ratio,"-0.250 [-0.273, -0.227]"
+b,"NAF (refit, 20 epochs)",Weak,Defect median,"-0.111 [-0.123, -0.099]"
+b,"NAF (refit, 20 epochs)",Weak,Clean 99.97th pct.,"-0.017 [-0.021, -0.013]"
+b,"NAF (refit, 20 epochs)",Weak,Score ratio,"-0.107 [-0.121, -0.093]"
+b,"NAF (refit, longer fit)",Nominal,Defect median,"-0.277 [-0.294, -0.259]"
+b,"NAF (refit, longer fit)",Nominal,Clean 99.97th pct.,"-0.021 [-0.024, -0.018]"
+b,"NAF (refit, longer fit)",Nominal,Score ratio,"-0.278 [-0.296, -0.260]"
+b,"NAF (refit, longer fit)",Weak,Defect median,"-0.107 [-0.123, -0.091]"
+b,"NAF (refit, longer fit)",Weak,Clean 99.97th pct.,"-0.026 [-0.029, -0.024]"
+b,"NAF (refit, longer fit)",Weak,Score ratio,"-0.105 [-0.121, -0.089]"
+b,True HR (reference),Nominal,Defect median,"-0.093 [-0.110, -0.075]"
+b,True HR (reference),Nominal,Clean 99.97th pct.,"-0.070 [-0.071, -0.069]"
+b,True HR (reference),Nominal,Score ratio,"-0.070 [-0.089, -0.052]"
+b,True HR (reference),Weak,Defect median,"-0.060 [-0.077, -0.044]"
+b,True HR (reference),Weak,Clean 99.97th pct.,"-0.069 [-0.073, -0.064]"
+b,True HR (reference),Weak,Score ratio,"-0.047 [-0.065, -0.029]"
+c,Bicubic,Clean,Normalizer,0.0845
+c,Bicubic,Clean,Difference from bicubic,---
+c,Bicubic,Clean,Factor,---
+c,Bicubic,Nominal,Normalizer,0.0783
+c,Bicubic,Nominal,Difference from bicubic,---
+c,Bicubic,Nominal,Factor,---
+c,Bicubic,Weak,Normalizer,0.0818
+c,Bicubic,Weak,Difference from bicubic,---
+c,Bicubic,Weak,Factor,---
+c,SR-lite (5 epochs),Clean,Normalizer,0.1321
+c,SR-lite (5 epochs),Clean,Difference from bicubic,"0.0475 [0.0426, 0.0525]"
+c,SR-lite (5 epochs),Clean,Factor,1.49
+c,SR-lite (5 epochs),Nominal,Normalizer,0.1195
+c,SR-lite (5 epochs),Nominal,Difference from bicubic,"0.0413 [0.0386, 0.0439]"
+c,SR-lite (5 epochs),Nominal,Factor,1.51
+c,SR-lite (5 epochs),Weak,Normalizer,0.1256
+c,SR-lite (5 epochs),Weak,Difference from bicubic,"0.0438 [0.0395, 0.0481]"
+c,SR-lite (5 epochs),Weak,Factor,1.49
+c,SR-lite (longer fit),Clean,Normalizer,0.1882
+c,SR-lite (longer fit),Clean,Difference from bicubic,"0.1036 [0.1005, 0.1068]"
+c,SR-lite (longer fit),Clean,Factor,1.90
+c,SR-lite (longer fit),Nominal,Normalizer,0.1649
+c,SR-lite (longer fit),Nominal,Difference from bicubic,"0.0867 [0.0850, 0.0883]"
+c,SR-lite (longer fit),Nominal,Factor,2.09
+c,SR-lite (longer fit),Weak,Normalizer,0.1783
+c,SR-lite (longer fit),Weak,Difference from bicubic,"0.0965 [0.0929, 0.1002]"
+c,SR-lite (longer fit),Weak,Factor,1.97
+c,"NAF (refit, 20 epochs)",Clean,Normalizer,0.1520
+c,"NAF (refit, 20 epochs)",Clean,Difference from bicubic,"0.0675 [0.0598, 0.0752]"
+c,"NAF (refit, 20 epochs)",Clean,Factor,1.62
+c,"NAF (refit, 20 epochs)",Nominal,Normalizer,0.1348
+c,"NAF (refit, 20 epochs)",Nominal,Difference from bicubic,"0.0566 [0.0518, 0.0613]"
+c,"NAF (refit, 20 epochs)",Nominal,Factor,1.70
+c,"NAF (refit, 20 epochs)",Weak,Normalizer,0.1412
+c,"NAF (refit, 20 epochs)",Weak,Difference from bicubic,"0.0594 [0.0537, 0.0651]"
+c,"NAF (refit, 20 epochs)",Weak,Factor,1.64
+c,"NAF (refit, longer fit)",Clean,Normalizer,0.1607
+c,"NAF (refit, longer fit)",Clean,Difference from bicubic,"0.0762 [0.0703, 0.0821]"
+c,"NAF (refit, longer fit)",Clean,Factor,1.66
+c,"NAF (refit, longer fit)",Nominal,Normalizer,0.1401
+c,"NAF (refit, longer fit)",Nominal,Difference from bicubic,"0.0618 [0.0587, 0.0650]"
+c,"NAF (refit, longer fit)",Nominal,Factor,1.75
+c,"NAF (refit, longer fit)",Weak,Normalizer,0.1480
+c,"NAF (refit, longer fit)",Weak,Difference from bicubic,"0.0662 [0.0619, 0.0705]"
+c,"NAF (refit, longer fit)",Weak,Factor,1.70
+c,True HR (reference),Clean,Normalizer,0.1922
+c,True HR (reference),Clean,Difference from bicubic,"0.1077 [0.1049, 0.1104]"
+c,True HR (reference),Clean,Factor,1.88
+c,True HR (reference),Nominal,Normalizer,0.1713
+c,True HR (reference),Nominal,Difference from bicubic,"0.0931 [0.0921, 0.0941]"
+c,True HR (reference),Nominal,Factor,2.12
+c,True HR (reference),Weak,Normalizer,0.1824
+c,True HR (reference),Weak,Difference from bicubic,"0.1006 [0.0975, 0.1037]"
+c,True HR (reference),Weak,Factor,1.96
+d,SR-lite (5 epochs),Nominal,Fixed normalizer,"-0.103 [-0.123, -0.084]"
+d,SR-lite (5 epochs),Nominal,Normalizer part,"-0.130 [-0.141, -0.119]"
+d,SR-lite (5 epochs),Nominal,Part minus fixed,"-0.026 [-0.054, 0.001]"
+d,SR-lite (5 epochs),Nominal,Share,56%
+d,SR-lite (5 epochs),Weak,Fixed normalizer,"0.016 [-0.012, 0.044]"
+d,SR-lite (5 epochs),Weak,Normalizer part,"-0.098 [-0.114, -0.083]"
+d,SR-lite (5 epochs),Weak,Part minus fixed,"-0.115 [-0.156, -0.073]"
+d,SR-lite (5 epochs),Weak,Share,---
+d,SR-lite (longer fit),Nominal,Fixed normalizer,"-0.133 [-0.174, -0.092]"
+d,SR-lite (longer fit),Nominal,Normalizer part,"-0.181 [-0.216, -0.145]"
+d,SR-lite (longer fit),Nominal,Part minus fixed,"-0.048 [-0.121, 0.026]"
+d,SR-lite (longer fit),Nominal,Share,58%
+d,SR-lite (longer fit),Weak,Fixed normalizer,"0.025 [-0.014, 0.065]"
+d,SR-lite (longer fit),Weak,Normalizer part,"-0.159 [-0.179, -0.139]"
+d,SR-lite (longer fit),Weak,Part minus fixed,"-0.184 [-0.242, -0.126]"
+d,SR-lite (longer fit),Weak,Share,---
+d,"NAF (refit, 20 epochs)",Nominal,Fixed normalizer,"-0.069 [-0.100, -0.037]"
+d,"NAF (refit, 20 epochs)",Nominal,Normalizer part,"-0.180 [-0.206, -0.155]"
+d,"NAF (refit, 20 epochs)",Nominal,Part minus fixed,"-0.112 [-0.165, -0.059]"
+d,"NAF (refit, 20 epochs)",Nominal,Share,72%
+d,"NAF (refit, 20 epochs)",Weak,Fixed normalizer,"0.011 [-0.005, 0.027]"
+d,"NAF (refit, 20 epochs)",Weak,Normalizer part,"-0.122 [-0.139, -0.105]"
+d,"NAF (refit, 20 epochs)",Weak,Part minus fixed,"-0.133 [-0.164, -0.102]"
+d,"NAF (refit, 20 epochs)",Weak,Share,---
+d,"NAF (refit, longer fit)",Nominal,Fixed normalizer,"-0.082 [-0.105, -0.060]"
+d,"NAF (refit, longer fit)",Nominal,Normalizer part,"-0.194 [-0.210, -0.178]"
+d,"NAF (refit, longer fit)",Nominal,Part minus fixed,"-0.112 [-0.147, -0.076]"
+d,"NAF (refit, longer fit)",Nominal,Share,70%
+d,"NAF (refit, longer fit)",Weak,Fixed normalizer,"0.027 [0.004, 0.051]"
+d,"NAF (refit, longer fit)",Weak,Normalizer part,"-0.134 [-0.152, -0.117]"
+d,"NAF (refit, longer fit)",Weak,Part minus fixed,"-0.162 [-0.200, -0.123]"
+d,"NAF (refit, longer fit)",Weak,Share,---
+e,Bicubic,Nominal,Factor,1.00
+e,Bicubic,Nominal,Defect median,---
+e,Bicubic,Nominal,Score ratio,---
+e,Bicubic,Nominal,Raw contrast,---
+e,Bicubic,Nominal,Hits,15/480
+e,Nearest-neighbour,Nominal,Factor,1.35
+e,Nearest-neighbour,Nominal,Defect median,"-0.054 [-0.067, -0.041]"
+e,Nearest-neighbour,Nominal,Score ratio,"-0.019 [-0.033, -0.006]"
+e,Nearest-neighbour,Nominal,Raw contrast,"0.0010 [-0.0004, 0.0024]"
+e,Nearest-neighbour,Nominal,Hits,15/480
+e,Bilinear,Nominal,Factor,0.86
+e,Bilinear,Nominal,Defect median,"0.030 [0.023, 0.037]"
+e,Bilinear,Nominal,Score ratio,"0.028 [0.022, 0.035]"
+e,Bilinear,Nominal,Raw contrast,"-0.0001 [-0.0007, 0.0005]"
+e,Bilinear,Nominal,Hits,17/480
+e,Lanczos,Nominal,Factor,1.06
+e,Lanczos,Nominal,Defect median,"-0.014 [-0.020, -0.009]"
+e,Lanczos,Nominal,Score ratio,"-0.014 [-0.019, -0.009]"
+e,Lanczos,Nominal,Raw contrast,"0.0000 [-0.0005, 0.0006]"
+e,Lanczos,Nominal,Hits,14/480
+e,Denoised Lanczos,Nominal,Factor,0.79
+e,Denoised Lanczos,Nominal,Defect median,"0.043 [0.033, 0.053]"
+e,Denoised Lanczos,Nominal,Score ratio,"0.040 [0.031, 0.050]"
+e,Denoised Lanczos,Nominal,Raw contrast,"-0.0005 [-0.0011, 0.0001]"
+e,Denoised Lanczos,Nominal,Hits,19/480
+e,Wiener,Nominal,Factor,2.07
+e,Wiener,Nominal,Defect median,"-0.089 [-0.106, -0.071]"
+e,Wiener,Nominal,Score ratio,"-0.082 [-0.100, -0.065]"
+e,Wiener,Nominal,Raw contrast,"-0.0009 [-0.0023, 0.0005]"
+e,Wiener,Nominal,Hits,4/480
+e,Sharpened,Nominal,Factor,1.33
+e,Sharpened,Nominal,Defect median,"-0.038 [-0.051, -0.025]"
+e,Sharpened,Nominal,Score ratio,"-0.035 [-0.048, -0.022]"
+e,Sharpened,Nominal,Raw contrast,"0.0004 [-0.0007, 0.0015]"
+e,Sharpened,Nominal,Hits,12/480
+e,NAF heuristic,Nominal,Factor,1.27
+e,NAF heuristic,Nominal,Defect median,"-0.037 [-0.046, -0.028]"
+e,NAF heuristic,Nominal,Score ratio,"-0.034 [-0.043, -0.024]"
+e,NAF heuristic,Nominal,Raw contrast,"0.0013 [0.0005, 0.0021]"
+e,NAF heuristic,Nominal,Hits,16/480
+e,SR-lite (5 epochs),Nominal,Factor,1.51
+e,SR-lite (5 epochs),Nominal,Defect median,"-0.233 [-0.250, -0.217]"
+e,SR-lite (5 epochs),Nominal,Score ratio,"-0.224 [-0.242, -0.207]"
+e,SR-lite (5 epochs),Nominal,Raw contrast,"-0.0016 [-0.0038, 0.0005]"
+e,SR-lite (5 epochs),Nominal,Hits,4/480
+e,SR-lite (longer fit),Nominal,Factor,2.09
+e,SR-lite (longer fit),Nominal,Defect median,"-0.313 [-0.335, -0.292]"
+e,SR-lite (longer fit),Nominal,Score ratio,"-0.309 [-0.332, -0.287]"
+e,SR-lite (longer fit),Nominal,Raw contrast,"-0.0031 [-0.0066, 0.0004]"
+e,SR-lite (longer fit),Nominal,Hits,1/480
+e,"NAF (refit, 20 epochs)",Nominal,Factor,1.70
+e,"NAF (refit, 20 epochs)",Nominal,Defect median,"-0.249 [-0.272, -0.227]"
+e,"NAF (refit, 20 epochs)",Nominal,Score ratio,"-0.250 [-0.273, -0.227]"
+e,"NAF (refit, 20 epochs)",Nominal,Raw contrast,"0.0002 [-0.0028, 0.0032]"
+e,"NAF (refit, 20 epochs)",Nominal,Hits,2/480
+e,"NAF (refit, longer fit)",Nominal,Factor,1.75
+e,"NAF (refit, longer fit)",Nominal,Defect median,"-0.277 [-0.294, -0.259]"
+e,"NAF (refit, longer fit)",Nominal,Score ratio,"-0.278 [-0.296, -0.260]"
+e,"NAF (refit, longer fit)",Nominal,Raw contrast,"-0.0027 [-0.0044, -0.0010]"
+e,"NAF (refit, longer fit)",Nominal,Hits,4/480
+e,True HR (reference),Nominal,Factor,2.12
+e,True HR (reference),Nominal,Defect median,"-0.093 [-0.110, -0.075]"
+e,True HR (reference),Nominal,Score ratio,"-0.070 [-0.089, -0.052]"
+e,True HR (reference),Nominal,Raw contrast,"0.0299 [0.0264, 0.0335]"
+e,True HR (reference),Nominal,Hits,130/480

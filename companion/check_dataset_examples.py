@@ -14,7 +14,8 @@ The script
    PLOT_OUT/figures/fig_dataset_examples.pdf, and writes its figure data to PLOT_OUT/figure_data;
 4. checks that every one of the 36 image panels shows exactly the generated HR, LR or mask array of its field
    (the drawn raster, reduced by its nearest-neighbour upsampling factor, equals the array) on the stated grey range;
-5. compares the redrawn figure data with the shipped copy, byte for byte.
+5. compares the redrawn figure data with the shipped copy, byte for byte apart from line endings (CRLF and LF
+   count as equal, so the result does not depend on the platform or on the git line-ending setting).
 Compare the redrawn page with the published figure.
 
 Usage:
@@ -165,7 +166,8 @@ def main() -> None:
         chk(f"{tag} grey range", p["clim"], (float(p["vmin"]), float(p["vmax"])))
     # 5. figure data
     new = (a.plot_out / "figure_data" / "fig_dataset_examples.csv").read_bytes()
-    chk("redrawn figure data byte-identical to the shipped copy", new == a.figure_data.read_bytes(), True)
+    chk("redrawn figure data identical to the shipped copy apart from line endings",
+        new.replace(b"\r\n", b"\n") == a.figure_data.read_bytes().replace(b"\r\n", b"\n"), True)
     bad = [c for c in checks if not c["ok"]]
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps({"n_checks": len(checks), "n_failed": len(bad), "redrawn_figure":

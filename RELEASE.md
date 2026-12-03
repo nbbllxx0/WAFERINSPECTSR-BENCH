@@ -1,5 +1,25 @@
 # Release notes
 
+## 0.4.1-jm3
+
+Adds the checks of two further analyses of the revised JM3 manuscript and makes one existing check independent of
+line endings. No computation or staged result of 0.4.0-jm3 changed.
+
+- **Second detector, pre-sigmoid rescoring (post hoc).** Ten derived per-repetition records and the three tables of
+  the analysis (`artifacts/tables/second_detector_presigmoid/`), with a check that recomputes every table cell and
+  decision label from the records and re-derives the sigmoid-score rows against the prespecified second-detector
+  table (`companion/verify_presigmoid_rescore.py`; numpy and scipy only). `companion/check_displays.py` runs it as
+  the display `par_second_detector_presigmoid`. The logits are not regenerated: the release distributes no detector
+  weights or reconstructed images.
+- **Supplementary signal table, all five parts.** Per-field normalizer rows, per-defect-component score rows and the
+  printed values of the table (`artifacts/tables/signal_normalizer/`), with a check that recomputes every printed
+  value from these rows and from the staged signal, fidelity and count rows (`companion/verify_signal_panels.py`;
+  numpy and scipy only). `companion/check_displays.py` runs it under the display `tab_signal`. The per-field and
+  per-component rows are derived data and are not regenerated: the release distributes no reconstructed images or
+  full score maps.
+- **Line endings.** The dataset-examples check compares the redrawn figure data with the shipped copy apart from line
+  endings, so it gives the same result on every platform and git checkout setting.
+
 ## 0.4.0-jm3
 
 Repository: https://github.com/nbbllxx0/WAFERINSPECTSR-BENCH

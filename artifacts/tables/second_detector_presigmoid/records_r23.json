@@ -1,0 +1,977 @@
+{
+ "arms": {
+  "bicubic_reference": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010021661814173921,
+       "outside_tolerance": false,
+       "rate_max": 0.00010984574862560887,
+       "rate_min": 9.026790221269515e-05,
+       "strict_rate": 9.989682362890139e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0001002166181417392,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 9.989682362890138e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5833333333333334,
+        "hits_min4": 6,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 6,
+       "hits_min": 6
+      },
+      "sweep_min4": {
+       "hits_max": 6,
+       "hits_min": 6
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00030014864391432597,
+       "outside_tolerance": false,
+       "rate_max": 0.0003299735967810571,
+       "rate_min": 0.00027000005625992803,
+       "strict_rate": 0.0002998289966003863,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00030014864391432694,
+        "touches": 14
+       },
+       "strict_fewest": {
+        "attained_rate": 0.00029982899660038726,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.6388888888888888,
+        "hits_min4": 7,
+        "touches": 14
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 7,
+       "hits_min": 7
+      },
+      "sweep_min4": {
+       "hits_max": 7,
+       "hits_min": 7
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2674926,
+     "rate_carried_by_top_tie_group": 3.206904336760873e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 375,
+    "distinct_logits_among_them": 375,
+    "logit_max_among_them": 23.11994743347168,
+    "logit_min_among_them": 16.63863182067871
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00012044594746518109,
+       "outside_tolerance": true,
+       "rate_max": 0.00012044594746518109,
+       "rate_min": 0.0,
+       "strict_rate": 0.0,
+       "target": 0.0001,
+       "wide": true
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00012044594746518113,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.0,
+        "hits_min4": 0,
+        "touches": 0
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 6,
+       "hits_min": 0
+      },
+      "sweep_min4": {
+       "hits_max": 6,
+       "hits_min": 0
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00033478987630307887,
+       "outside_tolerance": true,
+       "rate_max": 0.00033478987630307887,
+       "rate_min": 0.00024079399079024488,
+       "strict_rate": 0.00024079399079024488,
+       "target": 0.0003,
+       "wide": true
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00033478987630307903,
+        "touches": 14
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002407939907902466,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.3333333333333333,
+        "hits_min4": 7,
+        "touches": 14
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 7,
+       "hits_min": 7
+      },
+      "sweep_min4": {
+       "hits_max": 7,
+       "hits_min": 7
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 375,
+     "n_levels": 2616735,
+     "rate_carried_by_top_tie_group": 0.00012044594746518109
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  },
+  "naf_refit": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.0001001602731489374,
+       "outside_tolerance": false,
+       "rate_max": 0.00010975910860755725,
+       "rate_min": 9.024149376181829e-05,
+       "strict_rate": 9.984062583499771e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010016027314893746,
+        "touches": 10
+       },
+       "strict_fewest": {
+        "attained_rate": 9.984062583499778e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5277777777777778,
+        "hits_min4": 2,
+        "touches": 10
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 2,
+       "hits_min": 1
+      },
+      "sweep_min4": {
+       "hits_max": 2,
+       "hits_min": 1
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00030014959475452773,
+       "outside_tolerance": false,
+       "rate_max": 0.00032991197619701516,
+       "rate_min": 0.0002700743656267456,
+       "strict_rate": 0.00029982992291684944,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0003001495947545298,
+        "touches": 12
+       },
+       "strict_fewest": {
+        "attained_rate": 0.00029982992291685144,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.1666666666666667,
+        "hits_min4": 4,
+        "touches": 12
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 4,
+       "hits_min": 4
+      },
+      "sweep_min4": {
+       "hits_max": 4,
+       "hits_min": 4
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2573465,
+     "rate_carried_by_top_tie_group": 3.209473338263084e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 404,
+    "distinct_logits_among_them": 404,
+    "logit_max_among_them": 22.27778434753418,
+    "logit_min_among_them": 16.635862350463867
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00012928561138254036,
+       "outside_tolerance": true,
+       "rate_max": 0.00012928561138254036,
+       "rate_min": 0.0,
+       "strict_rate": 0.0,
+       "target": 0.0001,
+       "wide": true
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00012928561138254128,
+        "touches": 10
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.0,
+        "hits_min4": 0,
+        "touches": 0
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 2,
+       "hits_min": 0
+      },
+      "sweep_min4": {
+       "hits_max": 2,
+       "hits_min": 0
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0003027087676858085,
+       "outside_tolerance": false,
+       "rate_max": 0.0003027087676858085,
+       "rate_min": 0.0003027087676858085,
+       "strict_rate": 0.0002652763729156066,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00030270876768581027,
+        "touches": 12
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002652763729156081,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.0694444444444444,
+        "hits_min4": 4,
+        "touches": 12
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 4,
+       "hits_min": 4
+      },
+      "sweep_min4": {
+       "hits_max": 4,
+       "hits_min": 4
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 404,
+     "n_levels": 2556347,
+     "rate_carried_by_top_tie_group": 0.00012928561138254036
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  },
+  "naf_refit_long": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010013249813495324,
+       "outside_tolerance": false,
+       "rate_max": 0.0001097317644735006,
+       "rate_min": 9.021519194522697e-05,
+       "strict_rate": 9.981155080112694e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010013249813495338,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 9.981155080112708e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5555555555555556,
+        "hits_min4": 9,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 9,
+       "hits_min": 9
+      },
+      "sweep_min4": {
+       "hits_max": 9,
+       "hits_min": 9
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0003001155703112221,
+       "outside_tolerance": false,
+       "rate_max": 0.0003298757378972092,
+       "rate_min": 0.00027004485947364887,
+       "strict_rate": 0.00029979486013059813,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00030011557031122397,
+        "touches": 15
+       },
+       "strict_fewest": {
+        "attained_rate": 0.00029979486013060003,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.375,
+        "hits_min4": 10,
+        "touches": 15
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 10,
+       "hits_min": 10
+      },
+      "sweep_min4": {
+       "hits_max": 10,
+       "hits_min": 10
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2212484,
+     "rate_carried_by_top_tie_group": 3.191038542639933e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 24,
+    "distinct_logits_among_them": 24,
+    "logit_max_among_them": 17.97196388244629,
+    "logit_min_among_them": 16.641658782958984
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010621282764182437,
+       "outside_tolerance": false,
+       "rate_max": 0.00010621282764182437,
+       "rate_min": 9.469332313350975e-05,
+       "strict_rate": 9.981155080112695e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010621282764182453,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 9.981155080112708e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5555555555555556,
+        "hits_min4": 9,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 9,
+       "hits_min": 9
+      },
+      "sweep_min4": {
+       "hits_max": 9,
+       "hits_min": 9
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00030235673170554727,
+       "outside_tolerance": false,
+       "rate_max": 0.0003289145230231234,
+       "rate_min": 0.00027068627983489686,
+       "strict_rate": 0.0002994757220587027,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0003023567317055491,
+        "touches": 15
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002994757220587046,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.375,
+        "hits_min4": 10,
+        "touches": 15
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 10,
+       "hits_min": 10
+      },
+      "sweep_min4": {
+       "hits_max": 10,
+       "hits_min": 10
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 24,
+     "n_levels": 2191423,
+     "rate_carried_by_top_tie_group": 7.672273510738035e-06
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  },
+  "sr_lite": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010012831782702663,
+       "outside_tolerance": false,
+       "rate_max": 0.00010972946640429503,
+       "rate_min": 9.020348742956179e-05,
+       "strict_rate": 9.980855276481315e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010012831782702667,
+        "touches": 10
+       },
+       "strict_fewest": {
+        "attained_rate": 9.980855276481319e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.3888888888888889,
+        "hits_min4": 0,
+        "touches": 10
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 0,
+       "hits_min": 0
+      },
+      "sweep_min4": {
+       "hits_max": 0,
+       "hits_min": 0
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00030009877131404654,
+       "outside_tolerance": false,
+       "rate_max": 0.0003299012627800547,
+       "rate_min": 0.0002700049728662944,
+       "strict_rate": 0.00029977909947636824,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0003000987713140468,
+        "touches": 12
+       },
+       "strict_fewest": {
+        "attained_rate": 0.00029977909947636846,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.6805555555555556,
+        "hits_min4": 5,
+        "touches": 12
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 5,
+       "hits_min": 4
+      },
+      "sweep_min4": {
+       "hits_max": 5,
+       "hits_min": 4
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2296751,
+     "rate_carried_by_top_tie_group": 3.191038542639933e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 4949,
+    "distinct_logits_among_them": 4943,
+    "logit_max_among_them": 25.463136672973633,
+    "logit_min_among_them": 16.635690689086914
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.0015839524491680515,
+       "outside_tolerance": true,
+       "rate_max": 0.0015839524491680515,
+       "rate_min": 0.0,
+       "strict_rate": 0.0,
+       "target": 0.0001,
+       "wide": true
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0015839524491679854,
+        "touches": 16
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.0,
+        "hits_min4": 0,
+        "touches": 0
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 10,
+       "hits_min": 0
+      },
+      "sweep_min4": {
+       "hits_max": 10,
+       "hits_min": 0
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0015839524491680515,
+       "outside_tolerance": true,
+       "rate_max": 0.0015839524491680515,
+       "rate_min": 0.0,
+       "strict_rate": 0.0,
+       "target": 0.0003,
+       "wide": true
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0015839524491679854,
+        "touches": 16
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.0,
+        "hits_min4": 0,
+        "touches": 0
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 10,
+       "hits_min": 0
+      },
+      "sweep_min4": {
+       "hits_max": 10,
+       "hits_min": 0
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 4949,
+     "n_levels": 2161529,
+     "rate_carried_by_top_tie_group": 0.0015839524491680515
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  },
+  "sr_lite_long": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010015897743192506,
+       "outside_tolerance": false,
+       "rate_max": 0.00010975907021213484,
+       "rate_min": 9.023970298713709e-05,
+       "strict_rate": 9.983987357766106e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010015897743192508,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 9.98398735776611e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5416666666666666,
+        "hits_min4": 11,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 11,
+       "hits_min": 11
+      },
+      "sweep_min4": {
+       "hits_max": 11,
+       "hits_min": 11
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0003002158160562838,
+       "outside_tolerance": false,
+       "rate_max": 0.00032997233291967777,
+       "rate_min": 0.0002701280731906517,
+       "strict_rate": 0.0002998961687423441,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00030021581605628586,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002998961687423462,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.3194444444444444,
+        "hits_min4": 11,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 11,
+       "hits_min": 11
+      },
+      "sweep_min4": {
+       "hits_max": 11,
+       "hits_min": 11
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2039720,
+     "rate_carried_by_top_tie_group": 3.191038542639933e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 7,
+    "distinct_logits_among_them": 7,
+    "logit_max_among_them": 19.494718551635742,
+    "logit_min_among_them": 16.71485710144043
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010207744656417705,
+       "outside_tolerance": false,
+       "rate_max": 0.00010943927569929702,
+       "rate_min": 9.119916433596475e-05,
+       "strict_rate": 9.76001508051094e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010207744656417707,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 9.760015080510942e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.5416666666666666,
+        "hits_min4": 11,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 11,
+       "hits_min": 11
+      },
+      "sweep_min4": {
+       "hits_max": 11,
+       "hits_min": 11
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.00030021581605628385,
+       "outside_tolerance": false,
+       "rate_max": 0.00032965322906541384,
+       "rate_min": 0.0002723670275543472,
+       "strict_rate": 0.0002986144106334804,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00030021581605628586,
+        "touches": 13
+       },
+       "strict_fewest": {
+        "attained_rate": 0.00029861441063348246,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.3194444444444444,
+        "hits_min4": 11,
+        "touches": 13
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 11,
+       "hits_min": 11
+      },
+      "sweep_min4": {
+       "hits_max": 11,
+       "hits_min": 11
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 7,
+     "n_levels": 2031989,
+     "rate_carried_by_top_tie_group": 2.236377795880587e-06
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  },
+  "true_hr": {
+   "logit_rank": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010006916313937818,
+       "outside_tolerance": false,
+       "rate_max": 0.0001099898649790399,
+       "rate_min": 9.014905550187737e-05,
+       "strict_rate": 9.974951582543848e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010006916313937832,
+        "touches": 40
+       },
+       "strict_fewest": {
+        "attained_rate": 9.974951582543863e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.375,
+        "hits_min4": 38,
+        "touches": 40
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 38,
+       "hits_min": 38
+      },
+      "sweep_min4": {
+       "hits_max": 38,
+       "hits_min": 38
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0003000831429627302,
+       "outside_tolerance": false,
+       "rate_max": 0.0003298445636800357,
+       "rate_min": 0.00027031400503718753,
+       "strict_rate": 0.00029976245252905407,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0003000831429627316,
+        "touches": 42
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002997624525290555,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.4722222222222223,
+        "hits_min4": 40,
+        "touches": 42
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 40,
+       "hits_min": 40
+      },
+      "sweep_min4": {
+       "hits_max": 40,
+       "hits_min": 40
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2164536,
+     "rate_carried_by_top_tie_group": 3.248862897985705e-07
+    }
+   },
+   "parity": {
+    "logits_finite": true,
+    "output_equals_cached_map_bitwise": true,
+    "sigmoid_of_logit_equals_output": true
+   },
+   "rank_transform_distinct_and_ordered": true,
+   "saturation_nominal_clean": {
+    "clean_pixels_sigmoid_eq_1": 0,
+    "distinct_logits_among_them": 0,
+    "logit_max_among_them": null,
+    "logit_min_among_them": null
+   },
+   "sigmoid_native": {
+    "targets": {
+     "1e-04": {
+      "bracket": {
+       "liberal_rate": 0.00010006916313937818,
+       "outside_tolerance": false,
+       "rate_max": 0.0001099898649790399,
+       "rate_min": 9.014905550187737e-05,
+       "strict_rate": 9.974951582543848e-05,
+       "target": 0.0001,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.00010006916313937832,
+        "touches": 40
+       },
+       "strict_fewest": {
+        "attained_rate": 9.974951582543863e-05,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 0.375,
+        "hits_min4": 38,
+        "touches": 40
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 38,
+       "hits_min": 38
+      },
+      "sweep_min4": {
+       "hits_max": 38,
+       "hits_min": 38
+      }
+     },
+     "3e-04": {
+      "bracket": {
+       "liberal_rate": 0.0003000831429627302,
+       "outside_tolerance": false,
+       "rate_max": 0.0003298445636800357,
+       "rate_min": 0.00027031400503718753,
+       "strict_rate": 0.00029976245252905407,
+       "target": 0.0003,
+       "wide": false
+      },
+      "cuts": {
+       "liberal_most": {
+        "attained_rate": 0.0003000831429627316,
+        "touches": 42
+       },
+       "strict_fewest": {
+        "attained_rate": 0.0002997624525290555,
+        "eligible_truths": 48,
+        "fa_per_field_composite_min4": 1.4722222222222223,
+        "hits_min4": 40,
+        "touches": 42
+       }
+      },
+      "sweep_min1": {
+       "hits_max": 40,
+       "hits_min": 40
+      },
+      "sweep_min4": {
+       "hits_max": 40,
+       "hits_min": 40
+      }
+     }
+    },
+    "tie": {
+     "clean_pixels_tied_at_max": 1,
+     "n_levels": 2162703,
+     "rate_carried_by_top_tie_group": 3.248862897985705e-07
+    }
+   },
+   "sigmoid_native_reproduces_prespecified_result": true,
+   "status": "scored"
+  }
+ },
+ "repetition": 23
+}

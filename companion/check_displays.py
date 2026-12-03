@@ -139,6 +139,19 @@ def main() -> None:
                 ok = bool(rep) and rep["n_failed"] == 0
                 detail.append(f"dataset examples (fields, panel arrays against the archived arrays, redraw): "
                               f"{rep['n_checks'] if rep else 0} checks, {rep['n_failed'] if rep else '?'} failed")
+            elif key == "signal_panels":
+                rep = load("outputs/signal_panels_check.json")
+                ok = bool(rep) and rep["pass"] and rep["n_cells"] > 0
+                detail.append(f"signal table printed values: {rep['n_cells'] if rep else 0} cells, "
+                              f"{rep['n_cells_failed'] if rep else '?'} differ; "
+                              f"{rep['n_checks'] if rep else 0} row checks, "
+                              f"{rep['n_checks_failed'] if rep else '?'} failed")
+            elif key == "presigmoid":
+                rep = load("outputs/presigmoid_check.json")
+                n = len(rep["checks"]) if rep else 0
+                ok = bool(rep) and rep["pass"] and n > 0 and all(c["pass"] for c in rep["checks"])
+                detail.append(f"pre-sigmoid rescoring: {n} checks, "
+                              f"{sum(not c['pass'] for c in rep['checks']) if rep else '?'} failed")
             elif key == "carinthia":
                 c = [x for cm, x in zip(cmds, res) if "prepare_carinthia_s.py" in cm][0]
                 if c["status"] == "not_run":
